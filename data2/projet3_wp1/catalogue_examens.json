@@ -1,0 +1,4474 @@
+[
+  {
+    "id_examen": "EX_001",
+    "nom_examen": "Radiographie du thorax",
+    "modalite": "Radiographie",
+    "region": "thorax",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "de la poitrine",
+      "des poumons",
+      "radio",
+      "radiographie",
+      "thorax"
+    ],
+    "formes_orales": [
+      "une radiographie du thorax",
+      "une radiographie des poumons",
+      "une radiographie de la poitrine",
+      "une radio du thorax",
+      "une radio des poumons",
+      "une radio de la poitrine"
+    ],
+    "confusions_frequentes": [
+      "EX_064",
+      "EX_154"
+    ],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_002",
+    "nom_examen": "Radiographie de l'abdomen",
+    "modalite": "Radiographie",
+    "region": "abdomen",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "abdomen",
+      "du ventre",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie de l'abdomen",
+      "une radiographie du ventre",
+      "une radio de l'abdomen",
+      "une radio du ventre"
+    ],
+    "confusions_frequentes": [
+      "EX_031",
+      "EX_066",
+      "EX_144"
+    ],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_003",
+    "nom_examen": "Radiographie du crâne",
+    "modalite": "Radiographie",
+    "region": "crâne",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "crâne",
+      "de la tête",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie du crâne",
+      "une radiographie de la tête",
+      "une radio du crâne",
+      "une radio de la tête"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_004",
+    "nom_examen": "Radiographie des sinus",
+    "modalite": "Radiographie",
+    "region": "sinus",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "radio",
+      "radiographie",
+      "sinus"
+    ],
+    "formes_orales": [
+      "une radiographie des sinus",
+      "une radio des sinus"
+    ],
+    "confusions_frequentes": [
+      "EX_072"
+    ],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_005",
+    "nom_examen": "Radiographie du rachis cervical",
+    "modalite": "Radiographie",
+    "region": "rachis cervical",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "de la nuque",
+      "des cervicales",
+      "rachis cervical",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie du rachis cervical",
+      "une radiographie des cervicales",
+      "une radiographie de la nuque",
+      "une radio du rachis cervical",
+      "une radio des cervicales",
+      "une radio de la nuque"
+    ],
+    "confusions_frequentes": [
+      "EX_078",
+      "EX_112",
+      "EX_006",
+      "EX_007",
+      "EX_008"
+    ],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_006",
+    "nom_examen": "Radiographie du rachis dorsal",
+    "modalite": "Radiographie",
+    "region": "rachis dorsal",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "des dorsales",
+      "du dos",
+      "rachis dorsal",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie du rachis dorsal",
+      "une radiographie du dos",
+      "une radiographie des dorsales",
+      "une radio du rachis dorsal",
+      "une radio du dos",
+      "une radio des dorsales"
+    ],
+    "confusions_frequentes": [
+      "EX_080",
+      "EX_114",
+      "EX_005",
+      "EX_007",
+      "EX_008"
+    ],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_007",
+    "nom_examen": "Radiographie du rachis lombaire",
+    "modalite": "Radiographie",
+    "region": "rachis lombaire",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "des lombaires",
+      "du bas du dos",
+      "du dos",
+      "rachis lombaire",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie du rachis lombaire",
+      "une radiographie du dos",
+      "une radiographie du bas du dos",
+      "une radiographie des lombaires",
+      "une radio du rachis lombaire",
+      "une radio du dos",
+      "une radio du bas du dos",
+      "une radio des lombaires"
+    ],
+    "confusions_frequentes": [
+      "EX_082",
+      "EX_116",
+      "EX_005",
+      "EX_006",
+      "EX_008"
+    ],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_008",
+    "nom_examen": "Radiographie du rachis entier",
+    "modalite": "Radiographie",
+    "region": "rachis entier",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "de la colonne entière",
+      "du dos",
+      "rachis entier",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie du rachis entier",
+      "une radiographie du dos",
+      "une radiographie de la colonne entière",
+      "une radio du rachis entier",
+      "une radio du dos",
+      "une radio de la colonne entière"
+    ],
+    "confusions_frequentes": [
+      "EX_118",
+      "EX_005",
+      "EX_006",
+      "EX_007"
+    ],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_009",
+    "nom_examen": "Radiographie du bassin",
+    "modalite": "Radiographie",
+    "region": "bassin",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "bassin",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie du bassin",
+      "une radio du bassin"
+    ],
+    "confusions_frequentes": [
+      "EX_138"
+    ],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_010",
+    "nom_examen": "Radiographie de la hanche",
+    "modalite": "Radiographie",
+    "region": "hanche",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "hanche",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie de la hanche",
+      "une radio de la hanche"
+    ],
+    "confusions_frequentes": [
+      "EX_047",
+      "EX_092",
+      "EX_126"
+    ],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_011",
+    "nom_examen": "Radiographie du fémur",
+    "modalite": "Radiographie",
+    "region": "fémur",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "de la cuisse",
+      "fémur",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie du fémur",
+      "une radiographie de la cuisse",
+      "une radio du fémur",
+      "une radio de la cuisse"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_012",
+    "nom_examen": "Radiographie du genou",
+    "modalite": "Radiographie",
+    "region": "genou",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "genou",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie du genou",
+      "une radio du genou"
+    ],
+    "confusions_frequentes": [
+      "EX_046",
+      "EX_084",
+      "EX_122"
+    ],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_013",
+    "nom_examen": "Radiographie de la jambe",
+    "modalite": "Radiographie",
+    "region": "jambe",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "du tibia",
+      "jambe",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie de la jambe",
+      "une radiographie du tibia",
+      "une radio de la jambe",
+      "une radio du tibia"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_014",
+    "nom_examen": "Radiographie de la cheville",
+    "modalite": "Radiographie",
+    "region": "cheville",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "cheville",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie de la cheville",
+      "une radio de la cheville"
+    ],
+    "confusions_frequentes": [
+      "EX_048",
+      "EX_086",
+      "EX_128"
+    ],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_015",
+    "nom_examen": "Radiographie du pied",
+    "modalite": "Radiographie",
+    "region": "pied",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "pied",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie du pied",
+      "une radio du pied"
+    ],
+    "confusions_frequentes": [
+      "EX_094",
+      "EX_130"
+    ],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_016",
+    "nom_examen": "Radiographie de l'épaule",
+    "modalite": "Radiographie",
+    "region": "épaule",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "radio",
+      "radiographie",
+      "épaule"
+    ],
+    "formes_orales": [
+      "une radiographie de l'épaule",
+      "une radio de l'épaule"
+    ],
+    "confusions_frequentes": [
+      "EX_045",
+      "EX_088",
+      "EX_124",
+      "EX_175"
+    ],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_017",
+    "nom_examen": "Radiographie du bras",
+    "modalite": "Radiographie",
+    "region": "bras",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "bras",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie du bras",
+      "une radio du bras"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_018",
+    "nom_examen": "Radiographie du coude",
+    "modalite": "Radiographie",
+    "region": "coude",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "coude",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie du coude",
+      "une radio du coude"
+    ],
+    "confusions_frequentes": [
+      "EX_096",
+      "EX_132"
+    ],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_019",
+    "nom_examen": "Radiographie de l'avant-bras",
+    "modalite": "Radiographie",
+    "region": "avant-bras",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "avant-bras",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie de l'avant-bras",
+      "une radio de l'avant-bras"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_020",
+    "nom_examen": "Radiographie du poignet",
+    "modalite": "Radiographie",
+    "region": "poignet",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "poignet",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie du poignet",
+      "une radio du poignet"
+    ],
+    "confusions_frequentes": [
+      "EX_049",
+      "EX_090",
+      "EX_134"
+    ],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_021",
+    "nom_examen": "Radiographie de la main",
+    "modalite": "Radiographie",
+    "region": "main",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "main",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie de la main",
+      "une radio de la main"
+    ],
+    "confusions_frequentes": [
+      "EX_136"
+    ],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_022",
+    "nom_examen": "Radiographie de la clavicule",
+    "modalite": "Radiographie",
+    "region": "clavicule",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "clavicule",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie de la clavicule",
+      "une radio de la clavicule"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_023",
+    "nom_examen": "Radiographie des côtes",
+    "modalite": "Radiographie",
+    "region": "côtes",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "côtes",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie des côtes",
+      "une radio des côtes"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_024",
+    "nom_examen": "Radiographie du massif facial",
+    "modalite": "Radiographie",
+    "region": "massif facial",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "du visage",
+      "massif facial",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie du massif facial",
+      "une radiographie du visage",
+      "une radio du massif facial",
+      "une radio du visage"
+    ],
+    "confusions_frequentes": [
+      "EX_076"
+    ],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_025",
+    "nom_examen": "Radiographie des orteils",
+    "modalite": "Radiographie",
+    "region": "orteils",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "orteils",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie des orteils",
+      "une radio des orteils"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_026",
+    "nom_examen": "Radiographie des doigts",
+    "modalite": "Radiographie",
+    "region": "doigts",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "doigts",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie des doigts",
+      "une radio des doigts"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_027",
+    "nom_examen": "Radiographie du sacrum et du coccyx",
+    "modalite": "Radiographie",
+    "region": "sacrum-coccyx",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "du coccyx",
+      "radio",
+      "radiographie",
+      "sacrum-coccyx"
+    ],
+    "formes_orales": [
+      "une radiographie du sacrum et du coccyx",
+      "une radiographie du coccyx",
+      "une radio du sacrum et du coccyx",
+      "une radio du coccyx"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_028",
+    "nom_examen": "Radiographie des rotules",
+    "modalite": "Radiographie",
+    "region": "rotules",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "radio",
+      "radiographie",
+      "rotules"
+    ],
+    "formes_orales": [
+      "une radiographie des rotules",
+      "une radio des rotules"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_029",
+    "nom_examen": "Radiographie du calcanéum",
+    "modalite": "Radiographie",
+    "region": "calcanéum",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "calcanéum",
+      "du talon",
+      "radio",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "une radiographie du calcanéum",
+      "une radiographie du talon",
+      "une radio du calcanéum",
+      "une radio du talon"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_030",
+    "nom_examen": "Radiographie du sternum",
+    "modalite": "Radiographie",
+    "region": "sternum",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "radio",
+      "radiographie",
+      "sternum"
+    ],
+    "formes_orales": [
+      "une radiographie du sternum",
+      "une radio du sternum"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_031",
+    "nom_examen": "Échographie de l'abdomen",
+    "modalite": "Échographie",
+    "region": "abdomen",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "abdomen",
+      "du ventre",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie de l'abdomen",
+      "une échographie du ventre",
+      "une écho de l'abdomen",
+      "une écho du ventre"
+    ],
+    "confusions_frequentes": [
+      "EX_002",
+      "EX_066",
+      "EX_144"
+    ],
+    "duree_min": 25,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_032",
+    "nom_examen": "Échographie du pelvis",
+    "modalite": "Échographie",
+    "region": "pelvis",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "du bas-ventre",
+      "pelvis",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie du pelvis",
+      "une échographie du bas-ventre",
+      "une écho du pelvis",
+      "une écho du bas-ventre"
+    ],
+    "confusions_frequentes": [
+      "EX_070",
+      "EX_140"
+    ],
+    "duree_min": 25,
+    "consigne_logistique": "vessie pleine"
+  },
+  {
+    "id_examen": "EX_033",
+    "nom_examen": "Échographie de grossesse du premier trimestre",
+    "modalite": "Échographie",
+    "region": "obstétricale 1T",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "de datation",
+      "de grossesse",
+      "obstétricale 1T",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie de grossesse du premier trimestre",
+      "une échographie de grossesse",
+      "une échographie de datation",
+      "une écho de grossesse du premier trimestre",
+      "une écho de grossesse",
+      "une écho de datation"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 25,
+    "consigne_logistique": "vessie pleine"
+  },
+  {
+    "id_examen": "EX_034",
+    "nom_examen": "Échographie de grossesse du deuxième trimestre",
+    "modalite": "Échographie",
+    "region": "obstétricale 2T",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "de grossesse",
+      "morphologique",
+      "obstétricale 2T",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie de grossesse du deuxième trimestre",
+      "une échographie de grossesse",
+      "une échographie morphologique",
+      "une écho de grossesse du deuxième trimestre",
+      "une écho de grossesse",
+      "une écho morphologique"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_035",
+    "nom_examen": "Échographie de grossesse du troisième trimestre",
+    "modalite": "Échographie",
+    "region": "obstétricale 3T",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "de croissance",
+      "de grossesse",
+      "obstétricale 3T",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie de grossesse du troisième trimestre",
+      "une échographie de grossesse",
+      "une échographie de croissance",
+      "une écho de grossesse du troisième trimestre",
+      "une écho de grossesse",
+      "une écho de croissance"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_036",
+    "nom_examen": "Échographie de la thyroïde",
+    "modalite": "Échographie",
+    "region": "thyroïde",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "thyroïde",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie de la thyroïde",
+      "une écho de la thyroïde"
+    ],
+    "confusions_frequentes": [
+      "EX_172"
+    ],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_037",
+    "nom_examen": "Échographie du cou",
+    "modalite": "Échographie",
+    "region": "cou",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "cou",
+      "des ganglions du cou",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie du cou",
+      "une échographie des ganglions du cou",
+      "une écho du cou",
+      "une écho des ganglions du cou"
+    ],
+    "confusions_frequentes": [
+      "EX_098",
+      "EX_150"
+    ],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_038",
+    "nom_examen": "Échographie mammaire",
+    "modalite": "Échographie",
+    "region": "sein",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "des seins",
+      "du sein",
+      "sein",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie mammaire",
+      "une échographie des seins",
+      "une échographie du sein",
+      "une écho mammaire",
+      "une écho des seins",
+      "une écho du sein"
+    ],
+    "confusions_frequentes": [
+      "EX_146",
+      "EX_163",
+      "EX_164",
+      "EX_165",
+      "EX_166"
+    ],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_039",
+    "nom_examen": "Échographie testiculaire",
+    "modalite": "Échographie",
+    "region": "testicules",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "des bourses",
+      "testicules",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie testiculaire",
+      "une échographie des bourses",
+      "une écho testiculaire",
+      "une écho des bourses"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_040",
+    "nom_examen": "Échographie de la prostate",
+    "modalite": "Échographie",
+    "region": "prostate",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "prostate",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie de la prostate",
+      "une écho de la prostate"
+    ],
+    "confusions_frequentes": [
+      "EX_142"
+    ],
+    "duree_min": 25,
+    "consigne_logistique": "vessie pleine"
+  },
+  {
+    "id_examen": "EX_041",
+    "nom_examen": "Échographie des reins",
+    "modalite": "Échographie",
+    "region": "reins",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "reins",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie des reins",
+      "une écho des reins"
+    ],
+    "confusions_frequentes": [
+      "EX_158",
+      "EX_177"
+    ],
+    "duree_min": 25,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_042",
+    "nom_examen": "Échographie de la vessie",
+    "modalite": "Échographie",
+    "region": "vessie",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "vessie",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie de la vessie",
+      "une écho de la vessie"
+    ],
+    "confusions_frequentes": [
+      "EX_180"
+    ],
+    "duree_min": 25,
+    "consigne_logistique": "vessie pleine"
+  },
+  {
+    "id_examen": "EX_043",
+    "nom_examen": "Échographie du foie",
+    "modalite": "Échographie",
+    "region": "foie",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "foie",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie du foie",
+      "une écho du foie"
+    ],
+    "confusions_frequentes": [
+      "EX_161"
+    ],
+    "duree_min": 25,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_044",
+    "nom_examen": "Échographie des parties molles",
+    "modalite": "Échographie",
+    "region": "parties molles",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "d'une boule",
+      "d'une grosseur",
+      "parties molles",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie des parties molles",
+      "une échographie d'une boule",
+      "une échographie d'une grosseur",
+      "une écho des parties molles",
+      "une écho d'une boule",
+      "une écho d'une grosseur"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_045",
+    "nom_examen": "Échographie de l'épaule",
+    "modalite": "Échographie",
+    "region": "épaule",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "écho",
+      "échographie",
+      "épaule"
+    ],
+    "formes_orales": [
+      "une échographie de l'épaule",
+      "une écho de l'épaule"
+    ],
+    "confusions_frequentes": [
+      "EX_016",
+      "EX_088",
+      "EX_124",
+      "EX_175"
+    ],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_046",
+    "nom_examen": "Échographie du genou",
+    "modalite": "Échographie",
+    "region": "genou",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "genou",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie du genou",
+      "une écho du genou"
+    ],
+    "confusions_frequentes": [
+      "EX_012",
+      "EX_084",
+      "EX_122"
+    ],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_047",
+    "nom_examen": "Échographie de la hanche",
+    "modalite": "Échographie",
+    "region": "hanche",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "hanche",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie de la hanche",
+      "une écho de la hanche"
+    ],
+    "confusions_frequentes": [
+      "EX_010",
+      "EX_092",
+      "EX_126"
+    ],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_048",
+    "nom_examen": "Échographie de la cheville",
+    "modalite": "Échographie",
+    "region": "cheville",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "cheville",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie de la cheville",
+      "une écho de la cheville"
+    ],
+    "confusions_frequentes": [
+      "EX_014",
+      "EX_086",
+      "EX_128"
+    ],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_049",
+    "nom_examen": "Échographie du poignet",
+    "modalite": "Échographie",
+    "region": "poignet",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "poignet",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie du poignet",
+      "une écho du poignet"
+    ],
+    "confusions_frequentes": [
+      "EX_020",
+      "EX_090",
+      "EX_134"
+    ],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_050",
+    "nom_examen": "Échographie du tendon d'Achille",
+    "modalite": "Échographie",
+    "region": "tendon d'Achille",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "tendon d'Achille",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie du tendon d'Achille",
+      "une écho du tendon d'Achille"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_051",
+    "nom_examen": "Échographie avec Doppler veineux des jambes",
+    "modalite": "Échographie",
+    "region": "doppler veineux",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "des veines des jambes",
+      "doppler veineux",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie avec Doppler veineux des jambes",
+      "une échographie des veines des jambes",
+      "une écho avec Doppler veineux des jambes",
+      "une écho des veines des jambes"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_052",
+    "nom_examen": "Échographie avec Doppler artériel des jambes",
+    "modalite": "Échographie",
+    "region": "doppler artériel",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "des artères des jambes",
+      "doppler artériel",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie avec Doppler artériel des jambes",
+      "une échographie des artères des jambes",
+      "une écho avec Doppler artériel des jambes",
+      "une écho des artères des jambes"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_053",
+    "nom_examen": "Échographie avec Doppler des carotides",
+    "modalite": "Échographie",
+    "region": "doppler carotides",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "des vaisseaux du cou",
+      "doppler carotides",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie avec Doppler des carotides",
+      "une échographie des vaisseaux du cou",
+      "une écho avec Doppler des carotides",
+      "une écho des vaisseaux du cou"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_054",
+    "nom_examen": "Échographie avec Doppler de l'aorte abdominale",
+    "modalite": "Échographie",
+    "region": "doppler aorte",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "doppler aorte",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie avec Doppler de l'aorte abdominale",
+      "une écho avec Doppler de l'aorte abdominale"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_055",
+    "nom_examen": "Échographie du coeur",
+    "modalite": "Échographie",
+    "region": "cardiaque",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "cardiaque",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie du coeur",
+      "une échographie cardiaque",
+      "une écho du coeur",
+      "une écho cardiaque"
+    ],
+    "confusions_frequentes": [
+      "EX_148",
+      "EX_157",
+      "EX_173"
+    ],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_056",
+    "nom_examen": "Échographie des glandes salivaires",
+    "modalite": "Échographie",
+    "region": "glandes salivaires",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "glandes salivaires",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie des glandes salivaires",
+      "une écho des glandes salivaires"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_057",
+    "nom_examen": "Échographie de la région inguinale",
+    "modalite": "Échographie",
+    "region": "inguinale",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "d'une hernie",
+      "de l'aine",
+      "inguinale",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie de la région inguinale",
+      "une échographie de l'aine",
+      "une échographie d'une hernie",
+      "une écho de la région inguinale",
+      "une écho de l'aine",
+      "une écho d'une hernie"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_058",
+    "nom_examen": "Échographie endovaginale",
+    "modalite": "Échographie",
+    "region": "endovaginale",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "endovaginale",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie endovaginale",
+      "une écho endovaginale"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_059",
+    "nom_examen": "Échographie pédiatrique de la hanche",
+    "modalite": "Échographie",
+    "region": "hanche bébé",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "de la hanche du bébé",
+      "hanche bébé",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie pédiatrique de la hanche",
+      "une échographie de la hanche du bébé",
+      "une écho pédiatrique de la hanche",
+      "une écho de la hanche du bébé"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_060",
+    "nom_examen": "Échographie transfontanellaire",
+    "modalite": "Échographie",
+    "region": "transfontanellaire",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "de la tête du nourrisson",
+      "transfontanellaire",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie transfontanellaire",
+      "une échographie de la tête du nourrisson",
+      "une écho transfontanellaire",
+      "une écho de la tête du nourrisson"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_061",
+    "nom_examen": "Échographie obstétricale avec Doppler",
+    "modalite": "Échographie",
+    "region": "doppler obstétrical",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "de grossesse avec Doppler",
+      "doppler obstétrical",
+      "écho",
+      "échographie"
+    ],
+    "formes_orales": [
+      "une échographie obstétricale avec Doppler",
+      "une échographie de grossesse avec Doppler",
+      "une écho obstétricale avec Doppler",
+      "une écho de grossesse avec Doppler"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_062",
+    "nom_examen": "Scanner du cerveau",
+    "modalite": "Scanner",
+    "region": "cerveau",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "cerveau",
+      "de la tête",
+      "du crâne",
+      "scan",
+      "scanner"
+    ],
+    "formes_orales": [
+      "un scanner du cerveau",
+      "un scanner de la tête",
+      "un scanner du crâne",
+      "un scan du cerveau",
+      "un scan de la tête",
+      "un scan du crâne"
+    ],
+    "confusions_frequentes": [
+      "EX_102",
+      "EX_160",
+      "EX_063"
+    ],
+    "duree_min": 20,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_063",
+    "nom_examen": "Scanner du cerveau avec injection",
+    "modalite": "Scanner",
+    "region": "cerveau",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "cerveau",
+      "de la tête",
+      "du crâne",
+      "scan",
+      "scanner",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "un scanner du cerveau avec injection",
+      "un scanner de la tête avec injection",
+      "un scanner du crâne avec injection",
+      "un scan du cerveau avec injection",
+      "un scan de la tête avec injection",
+      "un scan du crâne avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_102",
+      "EX_160",
+      "EX_062"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_064",
+    "nom_examen": "Scanner du thorax",
+    "modalite": "Scanner",
+    "region": "thorax",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "des poumons",
+      "scan",
+      "scanner",
+      "thorax"
+    ],
+    "formes_orales": [
+      "un scanner du thorax",
+      "un scanner des poumons",
+      "un scan du thorax",
+      "un scan des poumons"
+    ],
+    "confusions_frequentes": [
+      "EX_001",
+      "EX_065"
+    ],
+    "duree_min": 20,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_065",
+    "nom_examen": "Scanner du thorax avec injection",
+    "modalite": "Scanner",
+    "region": "thorax",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "des poumons",
+      "scan",
+      "scanner",
+      "thorax",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "un scanner du thorax avec injection",
+      "un scanner des poumons avec injection",
+      "un scan du thorax avec injection",
+      "un scan des poumons avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_001",
+      "EX_064"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_066",
+    "nom_examen": "Scanner de l'abdomen",
+    "modalite": "Scanner",
+    "region": "abdomen",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "abdomen",
+      "du ventre",
+      "scan",
+      "scanner"
+    ],
+    "formes_orales": [
+      "un scanner de l'abdomen",
+      "un scanner du ventre",
+      "un scan de l'abdomen",
+      "un scan du ventre"
+    ],
+    "confusions_frequentes": [
+      "EX_002",
+      "EX_031",
+      "EX_144",
+      "EX_067"
+    ],
+    "duree_min": 20,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_067",
+    "nom_examen": "Scanner de l'abdomen avec injection",
+    "modalite": "Scanner",
+    "region": "abdomen",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "abdomen",
+      "du ventre",
+      "scan",
+      "scanner",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "un scanner de l'abdomen avec injection",
+      "un scanner du ventre avec injection",
+      "un scan de l'abdomen avec injection",
+      "un scan du ventre avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_002",
+      "EX_031",
+      "EX_144",
+      "EX_066"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_068",
+    "nom_examen": "Scanner abdomino-pelvien",
+    "modalite": "Scanner",
+    "region": "abdomen-pelvis",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "abdomen-pelvis",
+      "du ventre et du bassin",
+      "scan",
+      "scanner"
+    ],
+    "formes_orales": [
+      "un scanner abdomino-pelvien",
+      "un scanner du ventre et du bassin",
+      "un scan abdomino-pelvien",
+      "un scan du ventre et du bassin"
+    ],
+    "confusions_frequentes": [
+      "EX_069"
+    ],
+    "duree_min": 20,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_069",
+    "nom_examen": "Scanner abdomino-pelvien avec injection",
+    "modalite": "Scanner",
+    "region": "abdomen-pelvis",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "abdomen-pelvis",
+      "du ventre et du bassin",
+      "scan",
+      "scanner",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "un scanner abdomino-pelvien avec injection",
+      "un scanner du ventre et du bassin avec injection",
+      "un scan abdomino-pelvien avec injection",
+      "un scan du ventre et du bassin avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_068"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_070",
+    "nom_examen": "Scanner du pelvis",
+    "modalite": "Scanner",
+    "region": "pelvis",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "pelvis",
+      "scan",
+      "scanner"
+    ],
+    "formes_orales": [
+      "un scanner du pelvis",
+      "un scan du pelvis"
+    ],
+    "confusions_frequentes": [
+      "EX_032",
+      "EX_140",
+      "EX_071"
+    ],
+    "duree_min": 20,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_071",
+    "nom_examen": "Scanner du pelvis avec injection",
+    "modalite": "Scanner",
+    "region": "pelvis",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "pelvis",
+      "scan",
+      "scanner",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "un scanner du pelvis avec injection",
+      "un scan du pelvis avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_032",
+      "EX_140",
+      "EX_070"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_072",
+    "nom_examen": "Scanner des sinus",
+    "modalite": "Scanner",
+    "region": "sinus",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "scan",
+      "scanner",
+      "sinus"
+    ],
+    "formes_orales": [
+      "un scanner des sinus",
+      "un scan des sinus"
+    ],
+    "confusions_frequentes": [
+      "EX_004",
+      "EX_073"
+    ],
+    "duree_min": 20,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_073",
+    "nom_examen": "Scanner des sinus avec injection",
+    "modalite": "Scanner",
+    "region": "sinus",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "scan",
+      "scanner",
+      "sinus",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "un scanner des sinus avec injection",
+      "un scan des sinus avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_004",
+      "EX_072"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_074",
+    "nom_examen": "Scanner des rochers",
+    "modalite": "Scanner",
+    "region": "oreille",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "des oreilles",
+      "oreille",
+      "scan",
+      "scanner"
+    ],
+    "formes_orales": [
+      "un scanner des rochers",
+      "un scanner des oreilles",
+      "un scan des rochers",
+      "un scan des oreilles"
+    ],
+    "confusions_frequentes": [
+      "EX_108",
+      "EX_075"
+    ],
+    "duree_min": 20,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_075",
+    "nom_examen": "Scanner des rochers avec injection",
+    "modalite": "Scanner",
+    "region": "oreille",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "des oreilles",
+      "oreille",
+      "scan",
+      "scanner",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "un scanner des rochers avec injection",
+      "un scanner des oreilles avec injection",
+      "un scan des rochers avec injection",
+      "un scan des oreilles avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_108",
+      "EX_074"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_076",
+    "nom_examen": "Scanner du massif facial",
+    "modalite": "Scanner",
+    "region": "massif facial",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "du visage",
+      "massif facial",
+      "scan",
+      "scanner"
+    ],
+    "formes_orales": [
+      "un scanner du massif facial",
+      "un scanner du visage",
+      "un scan du massif facial",
+      "un scan du visage"
+    ],
+    "confusions_frequentes": [
+      "EX_024",
+      "EX_077"
+    ],
+    "duree_min": 20,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_077",
+    "nom_examen": "Scanner du massif facial avec injection",
+    "modalite": "Scanner",
+    "region": "massif facial",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "du visage",
+      "massif facial",
+      "scan",
+      "scanner",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "un scanner du massif facial avec injection",
+      "un scanner du visage avec injection",
+      "un scan du massif facial avec injection",
+      "un scan du visage avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_024",
+      "EX_076"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_078",
+    "nom_examen": "Scanner du rachis cervical",
+    "modalite": "Scanner",
+    "region": "rachis cervical",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "des cervicales",
+      "rachis cervical",
+      "scan",
+      "scanner"
+    ],
+    "formes_orales": [
+      "un scanner du rachis cervical",
+      "un scanner des cervicales",
+      "un scan du rachis cervical",
+      "un scan des cervicales"
+    ],
+    "confusions_frequentes": [
+      "EX_005",
+      "EX_112",
+      "EX_080",
+      "EX_082",
+      "EX_079"
+    ],
+    "duree_min": 20,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_079",
+    "nom_examen": "Scanner du rachis cervical avec injection",
+    "modalite": "Scanner",
+    "region": "rachis cervical",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "des cervicales",
+      "rachis cervical",
+      "scan",
+      "scanner",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "un scanner du rachis cervical avec injection",
+      "un scanner des cervicales avec injection",
+      "un scan du rachis cervical avec injection",
+      "un scan des cervicales avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_005",
+      "EX_112",
+      "EX_081",
+      "EX_083",
+      "EX_078"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_080",
+    "nom_examen": "Scanner du rachis dorsal",
+    "modalite": "Scanner",
+    "region": "rachis dorsal",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "du dos",
+      "rachis dorsal",
+      "scan",
+      "scanner"
+    ],
+    "formes_orales": [
+      "un scanner du rachis dorsal",
+      "un scanner du dos",
+      "un scan du rachis dorsal",
+      "un scan du dos"
+    ],
+    "confusions_frequentes": [
+      "EX_006",
+      "EX_114",
+      "EX_078",
+      "EX_082",
+      "EX_081"
+    ],
+    "duree_min": 20,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_081",
+    "nom_examen": "Scanner du rachis dorsal avec injection",
+    "modalite": "Scanner",
+    "region": "rachis dorsal",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "du dos",
+      "rachis dorsal",
+      "scan",
+      "scanner",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "un scanner du rachis dorsal avec injection",
+      "un scanner du dos avec injection",
+      "un scan du rachis dorsal avec injection",
+      "un scan du dos avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_006",
+      "EX_114",
+      "EX_079",
+      "EX_083",
+      "EX_080"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_082",
+    "nom_examen": "Scanner du rachis lombaire",
+    "modalite": "Scanner",
+    "region": "rachis lombaire",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "du bas du dos",
+      "du dos",
+      "rachis lombaire",
+      "scan",
+      "scanner"
+    ],
+    "formes_orales": [
+      "un scanner du rachis lombaire",
+      "un scanner du dos",
+      "un scanner du bas du dos",
+      "un scan du rachis lombaire",
+      "un scan du dos",
+      "un scan du bas du dos"
+    ],
+    "confusions_frequentes": [
+      "EX_007",
+      "EX_116",
+      "EX_078",
+      "EX_080",
+      "EX_083"
+    ],
+    "duree_min": 20,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_083",
+    "nom_examen": "Scanner du rachis lombaire avec injection",
+    "modalite": "Scanner",
+    "region": "rachis lombaire",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "du bas du dos",
+      "du dos",
+      "rachis lombaire",
+      "scan",
+      "scanner",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "un scanner du rachis lombaire avec injection",
+      "un scanner du dos avec injection",
+      "un scanner du bas du dos avec injection",
+      "un scan du rachis lombaire avec injection",
+      "un scan du dos avec injection",
+      "un scan du bas du dos avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_007",
+      "EX_116",
+      "EX_079",
+      "EX_081",
+      "EX_082"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_084",
+    "nom_examen": "Scanner du genou",
+    "modalite": "Scanner",
+    "region": "genou",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "genou",
+      "scan",
+      "scanner"
+    ],
+    "formes_orales": [
+      "un scanner du genou",
+      "un scan du genou"
+    ],
+    "confusions_frequentes": [
+      "EX_012",
+      "EX_046",
+      "EX_122",
+      "EX_085"
+    ],
+    "duree_min": 20,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_085",
+    "nom_examen": "Scanner du genou avec injection",
+    "modalite": "Scanner",
+    "region": "genou",
+    "lateralite_applicable": "oui",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "genou",
+      "scan",
+      "scanner",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "un scanner du genou avec injection",
+      "un scan du genou avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_012",
+      "EX_046",
+      "EX_122",
+      "EX_084"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_086",
+    "nom_examen": "Scanner de la cheville",
+    "modalite": "Scanner",
+    "region": "cheville",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "cheville",
+      "scan",
+      "scanner"
+    ],
+    "formes_orales": [
+      "un scanner de la cheville",
+      "un scan de la cheville"
+    ],
+    "confusions_frequentes": [
+      "EX_014",
+      "EX_048",
+      "EX_128",
+      "EX_087"
+    ],
+    "duree_min": 20,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_087",
+    "nom_examen": "Scanner de la cheville avec injection",
+    "modalite": "Scanner",
+    "region": "cheville",
+    "lateralite_applicable": "oui",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "cheville",
+      "scan",
+      "scanner",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "un scanner de la cheville avec injection",
+      "un scan de la cheville avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_014",
+      "EX_048",
+      "EX_128",
+      "EX_086"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_088",
+    "nom_examen": "Scanner de l'épaule",
+    "modalite": "Scanner",
+    "region": "épaule",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "scan",
+      "scanner",
+      "épaule"
+    ],
+    "formes_orales": [
+      "un scanner de l'épaule",
+      "un scan de l'épaule"
+    ],
+    "confusions_frequentes": [
+      "EX_016",
+      "EX_045",
+      "EX_124",
+      "EX_175",
+      "EX_089"
+    ],
+    "duree_min": 20,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_089",
+    "nom_examen": "Scanner de l'épaule avec injection",
+    "modalite": "Scanner",
+    "region": "épaule",
+    "lateralite_applicable": "oui",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "scan",
+      "scanner",
+      "épaule",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "un scanner de l'épaule avec injection",
+      "un scan de l'épaule avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_016",
+      "EX_045",
+      "EX_124",
+      "EX_175",
+      "EX_088"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_090",
+    "nom_examen": "Scanner du poignet",
+    "modalite": "Scanner",
+    "region": "poignet",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "poignet",
+      "scan",
+      "scanner"
+    ],
+    "formes_orales": [
+      "un scanner du poignet",
+      "un scan du poignet"
+    ],
+    "confusions_frequentes": [
+      "EX_020",
+      "EX_049",
+      "EX_134",
+      "EX_091"
+    ],
+    "duree_min": 20,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_091",
+    "nom_examen": "Scanner du poignet avec injection",
+    "modalite": "Scanner",
+    "region": "poignet",
+    "lateralite_applicable": "oui",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "poignet",
+      "scan",
+      "scanner",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "un scanner du poignet avec injection",
+      "un scan du poignet avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_020",
+      "EX_049",
+      "EX_134",
+      "EX_090"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_092",
+    "nom_examen": "Scanner de la hanche",
+    "modalite": "Scanner",
+    "region": "hanche",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "hanche",
+      "scan",
+      "scanner"
+    ],
+    "formes_orales": [
+      "un scanner de la hanche",
+      "un scan de la hanche"
+    ],
+    "confusions_frequentes": [
+      "EX_010",
+      "EX_047",
+      "EX_126",
+      "EX_093"
+    ],
+    "duree_min": 20,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_093",
+    "nom_examen": "Scanner de la hanche avec injection",
+    "modalite": "Scanner",
+    "region": "hanche",
+    "lateralite_applicable": "oui",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "hanche",
+      "scan",
+      "scanner",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "un scanner de la hanche avec injection",
+      "un scan de la hanche avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_010",
+      "EX_047",
+      "EX_126",
+      "EX_092"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_094",
+    "nom_examen": "Scanner du pied",
+    "modalite": "Scanner",
+    "region": "pied",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "pied",
+      "scan",
+      "scanner"
+    ],
+    "formes_orales": [
+      "un scanner du pied",
+      "un scan du pied"
+    ],
+    "confusions_frequentes": [
+      "EX_015",
+      "EX_130",
+      "EX_095"
+    ],
+    "duree_min": 20,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_095",
+    "nom_examen": "Scanner du pied avec injection",
+    "modalite": "Scanner",
+    "region": "pied",
+    "lateralite_applicable": "oui",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "pied",
+      "scan",
+      "scanner",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "un scanner du pied avec injection",
+      "un scan du pied avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_015",
+      "EX_130",
+      "EX_094"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_096",
+    "nom_examen": "Scanner du coude",
+    "modalite": "Scanner",
+    "region": "coude",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "coude",
+      "scan",
+      "scanner"
+    ],
+    "formes_orales": [
+      "un scanner du coude",
+      "un scan du coude"
+    ],
+    "confusions_frequentes": [
+      "EX_018",
+      "EX_132",
+      "EX_097"
+    ],
+    "duree_min": 20,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_097",
+    "nom_examen": "Scanner du coude avec injection",
+    "modalite": "Scanner",
+    "region": "coude",
+    "lateralite_applicable": "oui",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "coude",
+      "scan",
+      "scanner",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "un scanner du coude avec injection",
+      "un scan du coude avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_018",
+      "EX_132",
+      "EX_096"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_098",
+    "nom_examen": "Scanner du cou",
+    "modalite": "Scanner",
+    "region": "cou",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "cou",
+      "scan",
+      "scanner"
+    ],
+    "formes_orales": [
+      "un scanner du cou",
+      "un scan du cou"
+    ],
+    "confusions_frequentes": [
+      "EX_037",
+      "EX_150",
+      "EX_099"
+    ],
+    "duree_min": 20,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_099",
+    "nom_examen": "Scanner du cou avec injection",
+    "modalite": "Scanner",
+    "region": "cou",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "cou",
+      "scan",
+      "scanner",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "un scanner du cou avec injection",
+      "un scan du cou avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_037",
+      "EX_150",
+      "EX_098"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_100",
+    "nom_examen": "Scanner dentaire",
+    "modalite": "Scanner",
+    "region": "dents",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "dents",
+      "des dents",
+      "scan",
+      "scanner"
+    ],
+    "formes_orales": [
+      "un scanner dentaire",
+      "un scanner des dents",
+      "un scan dentaire",
+      "un scan des dents"
+    ],
+    "confusions_frequentes": [
+      "EX_169",
+      "EX_101"
+    ],
+    "duree_min": 20,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_101",
+    "nom_examen": "Scanner dentaire avec injection",
+    "modalite": "Scanner",
+    "region": "dents",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "dents",
+      "des dents",
+      "scan",
+      "scanner",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "un scanner dentaire avec injection",
+      "un scanner des dents avec injection",
+      "un scan dentaire avec injection",
+      "un scan des dents avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_169",
+      "EX_100"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_102",
+    "nom_examen": "IRM du cerveau",
+    "modalite": "IRM",
+    "region": "cerveau",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "cerveau",
+      "de la tête",
+      "irm"
+    ],
+    "formes_orales": [
+      "une IRM du cerveau",
+      "une IRM de la tête"
+    ],
+    "confusions_frequentes": [
+      "EX_062",
+      "EX_155",
+      "EX_103"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_103",
+    "nom_examen": "IRM du cerveau avec injection",
+    "modalite": "IRM",
+    "region": "cerveau",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "cerveau",
+      "de la tête",
+      "irm",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM du cerveau avec injection",
+      "une IRM de la tête avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_062",
+      "EX_155",
+      "EX_102"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_104",
+    "nom_examen": "IRM de l'hypophyse",
+    "modalite": "IRM",
+    "region": "hypophyse",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "hypophyse",
+      "irm"
+    ],
+    "formes_orales": [
+      "une IRM de l'hypophyse"
+    ],
+    "confusions_frequentes": [
+      "EX_105"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_105",
+    "nom_examen": "IRM de l'hypophyse avec injection",
+    "modalite": "IRM",
+    "region": "hypophyse",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "hypophyse",
+      "irm",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM de l'hypophyse avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_104"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_106",
+    "nom_examen": "IRM des orbites",
+    "modalite": "IRM",
+    "region": "orbites",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "des yeux",
+      "irm",
+      "orbites"
+    ],
+    "formes_orales": [
+      "une IRM des orbites",
+      "une IRM des yeux"
+    ],
+    "confusions_frequentes": [
+      "EX_107"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_107",
+    "nom_examen": "IRM des orbites avec injection",
+    "modalite": "IRM",
+    "region": "orbites",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "des yeux",
+      "irm",
+      "orbites",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM des orbites avec injection",
+      "une IRM des yeux avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_106"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_108",
+    "nom_examen": "IRM des conduits auditifs",
+    "modalite": "IRM",
+    "region": "oreille",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "des oreilles",
+      "irm",
+      "oreille"
+    ],
+    "formes_orales": [
+      "une IRM des conduits auditifs",
+      "une IRM des oreilles"
+    ],
+    "confusions_frequentes": [
+      "EX_074",
+      "EX_109"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_109",
+    "nom_examen": "IRM des conduits auditifs avec injection",
+    "modalite": "IRM",
+    "region": "oreille",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "des oreilles",
+      "irm",
+      "oreille",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM des conduits auditifs avec injection",
+      "une IRM des oreilles avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_074",
+      "EX_108"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_110",
+    "nom_examen": "IRM des articulations de la mâchoire",
+    "modalite": "IRM",
+    "region": "mâchoire",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "de la mâchoire",
+      "irm",
+      "mâchoire"
+    ],
+    "formes_orales": [
+      "une IRM des articulations de la mâchoire",
+      "une IRM de la mâchoire"
+    ],
+    "confusions_frequentes": [
+      "EX_111"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_111",
+    "nom_examen": "IRM des articulations de la mâchoire avec injection",
+    "modalite": "IRM",
+    "region": "mâchoire",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "de la mâchoire",
+      "irm",
+      "mâchoire",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM des articulations de la mâchoire avec injection",
+      "une IRM de la mâchoire avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_110"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_112",
+    "nom_examen": "IRM du rachis cervical",
+    "modalite": "IRM",
+    "region": "rachis cervical",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "de la nuque",
+      "des cervicales",
+      "irm",
+      "rachis cervical"
+    ],
+    "formes_orales": [
+      "une IRM du rachis cervical",
+      "une IRM des cervicales",
+      "une IRM de la nuque"
+    ],
+    "confusions_frequentes": [
+      "EX_005",
+      "EX_078",
+      "EX_114",
+      "EX_116",
+      "EX_118",
+      "EX_113"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_113",
+    "nom_examen": "IRM du rachis cervical avec injection",
+    "modalite": "IRM",
+    "region": "rachis cervical",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "de la nuque",
+      "des cervicales",
+      "irm",
+      "rachis cervical",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM du rachis cervical avec injection",
+      "une IRM des cervicales avec injection",
+      "une IRM de la nuque avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_005",
+      "EX_078",
+      "EX_115",
+      "EX_117",
+      "EX_119",
+      "EX_112"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_114",
+    "nom_examen": "IRM du rachis dorsal",
+    "modalite": "IRM",
+    "region": "rachis dorsal",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "du dos",
+      "irm",
+      "rachis dorsal"
+    ],
+    "formes_orales": [
+      "une IRM du rachis dorsal",
+      "une IRM du dos"
+    ],
+    "confusions_frequentes": [
+      "EX_006",
+      "EX_080",
+      "EX_112",
+      "EX_116",
+      "EX_118",
+      "EX_115"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_115",
+    "nom_examen": "IRM du rachis dorsal avec injection",
+    "modalite": "IRM",
+    "region": "rachis dorsal",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "du dos",
+      "irm",
+      "rachis dorsal",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM du rachis dorsal avec injection",
+      "une IRM du dos avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_006",
+      "EX_080",
+      "EX_113",
+      "EX_117",
+      "EX_119",
+      "EX_114"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_116",
+    "nom_examen": "IRM du rachis lombaire",
+    "modalite": "IRM",
+    "region": "rachis lombaire",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "des lombaires",
+      "du bas du dos",
+      "du dos",
+      "irm",
+      "rachis lombaire"
+    ],
+    "formes_orales": [
+      "une IRM du rachis lombaire",
+      "une IRM du dos",
+      "une IRM du bas du dos",
+      "une IRM des lombaires"
+    ],
+    "confusions_frequentes": [
+      "EX_007",
+      "EX_082",
+      "EX_112",
+      "EX_114",
+      "EX_118",
+      "EX_117"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_117",
+    "nom_examen": "IRM du rachis lombaire avec injection",
+    "modalite": "IRM",
+    "region": "rachis lombaire",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "des lombaires",
+      "du bas du dos",
+      "du dos",
+      "irm",
+      "rachis lombaire",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM du rachis lombaire avec injection",
+      "une IRM du dos avec injection",
+      "une IRM du bas du dos avec injection",
+      "une IRM des lombaires avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_007",
+      "EX_082",
+      "EX_113",
+      "EX_115",
+      "EX_119",
+      "EX_116"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_118",
+    "nom_examen": "IRM du rachis entier",
+    "modalite": "IRM",
+    "region": "rachis entier",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "de la colonne entière",
+      "du dos",
+      "irm",
+      "rachis entier"
+    ],
+    "formes_orales": [
+      "une IRM du rachis entier",
+      "une IRM du dos",
+      "une IRM de la colonne entière"
+    ],
+    "confusions_frequentes": [
+      "EX_008",
+      "EX_112",
+      "EX_114",
+      "EX_116",
+      "EX_119"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_119",
+    "nom_examen": "IRM du rachis entier avec injection",
+    "modalite": "IRM",
+    "region": "rachis entier",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "de la colonne entière",
+      "du dos",
+      "irm",
+      "rachis entier",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM du rachis entier avec injection",
+      "une IRM du dos avec injection",
+      "une IRM de la colonne entière avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_008",
+      "EX_113",
+      "EX_115",
+      "EX_117",
+      "EX_118"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_120",
+    "nom_examen": "IRM des articulations sacro-iliaques",
+    "modalite": "IRM",
+    "region": "sacro-iliaques",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "irm",
+      "sacro-iliaques"
+    ],
+    "formes_orales": [
+      "une IRM des articulations sacro-iliaques"
+    ],
+    "confusions_frequentes": [
+      "EX_121"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_121",
+    "nom_examen": "IRM des articulations sacro-iliaques avec injection",
+    "modalite": "IRM",
+    "region": "sacro-iliaques",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "irm",
+      "sacro-iliaques",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM des articulations sacro-iliaques avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_120"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_122",
+    "nom_examen": "IRM du genou",
+    "modalite": "IRM",
+    "region": "genou",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "genou",
+      "irm"
+    ],
+    "formes_orales": [
+      "une IRM du genou"
+    ],
+    "confusions_frequentes": [
+      "EX_012",
+      "EX_046",
+      "EX_084",
+      "EX_123"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_123",
+    "nom_examen": "IRM du genou avec injection",
+    "modalite": "IRM",
+    "region": "genou",
+    "lateralite_applicable": "oui",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "genou",
+      "irm",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM du genou avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_012",
+      "EX_046",
+      "EX_084",
+      "EX_122"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_124",
+    "nom_examen": "IRM de l'épaule",
+    "modalite": "IRM",
+    "region": "épaule",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "irm",
+      "épaule"
+    ],
+    "formes_orales": [
+      "une IRM de l'épaule"
+    ],
+    "confusions_frequentes": [
+      "EX_016",
+      "EX_045",
+      "EX_088",
+      "EX_175",
+      "EX_125"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_125",
+    "nom_examen": "IRM de l'épaule avec injection",
+    "modalite": "IRM",
+    "region": "épaule",
+    "lateralite_applicable": "oui",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "irm",
+      "épaule",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM de l'épaule avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_016",
+      "EX_045",
+      "EX_088",
+      "EX_175",
+      "EX_124"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_126",
+    "nom_examen": "IRM de la hanche",
+    "modalite": "IRM",
+    "region": "hanche",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "hanche",
+      "irm"
+    ],
+    "formes_orales": [
+      "une IRM de la hanche"
+    ],
+    "confusions_frequentes": [
+      "EX_010",
+      "EX_047",
+      "EX_092",
+      "EX_127"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_127",
+    "nom_examen": "IRM de la hanche avec injection",
+    "modalite": "IRM",
+    "region": "hanche",
+    "lateralite_applicable": "oui",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "hanche",
+      "irm",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM de la hanche avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_010",
+      "EX_047",
+      "EX_092",
+      "EX_126"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_128",
+    "nom_examen": "IRM de la cheville",
+    "modalite": "IRM",
+    "region": "cheville",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "cheville",
+      "irm"
+    ],
+    "formes_orales": [
+      "une IRM de la cheville"
+    ],
+    "confusions_frequentes": [
+      "EX_014",
+      "EX_048",
+      "EX_086",
+      "EX_129"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_129",
+    "nom_examen": "IRM de la cheville avec injection",
+    "modalite": "IRM",
+    "region": "cheville",
+    "lateralite_applicable": "oui",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "cheville",
+      "irm",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM de la cheville avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_014",
+      "EX_048",
+      "EX_086",
+      "EX_128"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_130",
+    "nom_examen": "IRM du pied",
+    "modalite": "IRM",
+    "region": "pied",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "irm",
+      "pied"
+    ],
+    "formes_orales": [
+      "une IRM du pied"
+    ],
+    "confusions_frequentes": [
+      "EX_015",
+      "EX_094",
+      "EX_131"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_131",
+    "nom_examen": "IRM du pied avec injection",
+    "modalite": "IRM",
+    "region": "pied",
+    "lateralite_applicable": "oui",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "irm",
+      "pied",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM du pied avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_015",
+      "EX_094",
+      "EX_130"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_132",
+    "nom_examen": "IRM du coude",
+    "modalite": "IRM",
+    "region": "coude",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "coude",
+      "irm"
+    ],
+    "formes_orales": [
+      "une IRM du coude"
+    ],
+    "confusions_frequentes": [
+      "EX_018",
+      "EX_096",
+      "EX_133"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_133",
+    "nom_examen": "IRM du coude avec injection",
+    "modalite": "IRM",
+    "region": "coude",
+    "lateralite_applicable": "oui",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "coude",
+      "irm",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM du coude avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_018",
+      "EX_096",
+      "EX_132"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_134",
+    "nom_examen": "IRM du poignet",
+    "modalite": "IRM",
+    "region": "poignet",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "irm",
+      "poignet"
+    ],
+    "formes_orales": [
+      "une IRM du poignet"
+    ],
+    "confusions_frequentes": [
+      "EX_020",
+      "EX_049",
+      "EX_090",
+      "EX_135"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_135",
+    "nom_examen": "IRM du poignet avec injection",
+    "modalite": "IRM",
+    "region": "poignet",
+    "lateralite_applicable": "oui",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "irm",
+      "poignet",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM du poignet avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_020",
+      "EX_049",
+      "EX_090",
+      "EX_134"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_136",
+    "nom_examen": "IRM de la main",
+    "modalite": "IRM",
+    "region": "main",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "irm",
+      "main"
+    ],
+    "formes_orales": [
+      "une IRM de la main"
+    ],
+    "confusions_frequentes": [
+      "EX_021",
+      "EX_137"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_137",
+    "nom_examen": "IRM de la main avec injection",
+    "modalite": "IRM",
+    "region": "main",
+    "lateralite_applicable": "oui",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "irm",
+      "main",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM de la main avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_021",
+      "EX_136"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_138",
+    "nom_examen": "IRM du bassin",
+    "modalite": "IRM",
+    "region": "bassin",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "bassin",
+      "irm"
+    ],
+    "formes_orales": [
+      "une IRM du bassin"
+    ],
+    "confusions_frequentes": [
+      "EX_009",
+      "EX_139"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_139",
+    "nom_examen": "IRM du bassin avec injection",
+    "modalite": "IRM",
+    "region": "bassin",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "bassin",
+      "irm",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM du bassin avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_009",
+      "EX_138"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_140",
+    "nom_examen": "IRM pelvienne",
+    "modalite": "IRM",
+    "region": "pelvis",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "du petit bassin",
+      "irm",
+      "pelvis"
+    ],
+    "formes_orales": [
+      "une IRM pelvienne",
+      "une IRM du petit bassin"
+    ],
+    "confusions_frequentes": [
+      "EX_032",
+      "EX_070",
+      "EX_141"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_141",
+    "nom_examen": "IRM pelvienne avec injection",
+    "modalite": "IRM",
+    "region": "pelvis",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "du petit bassin",
+      "irm",
+      "pelvis",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM pelvienne avec injection",
+      "une IRM du petit bassin avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_032",
+      "EX_070",
+      "EX_140"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_142",
+    "nom_examen": "IRM de la prostate",
+    "modalite": "IRM",
+    "region": "prostate",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "irm",
+      "prostate"
+    ],
+    "formes_orales": [
+      "une IRM de la prostate"
+    ],
+    "confusions_frequentes": [
+      "EX_040",
+      "EX_143"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_143",
+    "nom_examen": "IRM de la prostate avec injection",
+    "modalite": "IRM",
+    "region": "prostate",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "irm",
+      "prostate",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM de la prostate avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_040",
+      "EX_142"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_144",
+    "nom_examen": "IRM de l'abdomen",
+    "modalite": "IRM",
+    "region": "abdomen",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "abdomen",
+      "du foie",
+      "du ventre",
+      "irm"
+    ],
+    "formes_orales": [
+      "une IRM de l'abdomen",
+      "une IRM du foie",
+      "une IRM du ventre"
+    ],
+    "confusions_frequentes": [
+      "EX_002",
+      "EX_031",
+      "EX_066",
+      "EX_145"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_145",
+    "nom_examen": "IRM de l'abdomen avec injection",
+    "modalite": "IRM",
+    "region": "abdomen",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "abdomen",
+      "du foie",
+      "du ventre",
+      "irm",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM de l'abdomen avec injection",
+      "une IRM du foie avec injection",
+      "une IRM du ventre avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_002",
+      "EX_031",
+      "EX_066",
+      "EX_144"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_146",
+    "nom_examen": "IRM des seins",
+    "modalite": "IRM",
+    "region": "sein",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "du sein",
+      "irm",
+      "sein"
+    ],
+    "formes_orales": [
+      "une IRM des seins",
+      "une IRM du sein"
+    ],
+    "confusions_frequentes": [
+      "EX_038",
+      "EX_163",
+      "EX_164",
+      "EX_165",
+      "EX_166",
+      "EX_147"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_147",
+    "nom_examen": "IRM des seins avec injection",
+    "modalite": "IRM",
+    "region": "sein",
+    "lateralite_applicable": "oui",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "du sein",
+      "irm",
+      "sein",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM des seins avec injection",
+      "une IRM du sein avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_038",
+      "EX_163",
+      "EX_164",
+      "EX_165",
+      "EX_166",
+      "EX_146"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_148",
+    "nom_examen": "IRM du coeur",
+    "modalite": "IRM",
+    "region": "cardiaque",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "cardiaque",
+      "irm"
+    ],
+    "formes_orales": [
+      "une IRM du coeur"
+    ],
+    "confusions_frequentes": [
+      "EX_055",
+      "EX_157",
+      "EX_173",
+      "EX_149"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_149",
+    "nom_examen": "IRM du coeur avec injection",
+    "modalite": "IRM",
+    "region": "cardiaque",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "cardiaque",
+      "irm",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM du coeur avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_055",
+      "EX_157",
+      "EX_173",
+      "EX_148"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_150",
+    "nom_examen": "IRM du cou",
+    "modalite": "IRM",
+    "region": "cou",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "cou",
+      "irm"
+    ],
+    "formes_orales": [
+      "une IRM du cou"
+    ],
+    "confusions_frequentes": [
+      "EX_037",
+      "EX_098",
+      "EX_151"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_151",
+    "nom_examen": "IRM du cou avec injection",
+    "modalite": "IRM",
+    "region": "cou",
+    "lateralite_applicable": "non",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "cou",
+      "irm",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM du cou avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_037",
+      "EX_098",
+      "EX_150"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_152",
+    "nom_examen": "IRM du plexus brachial",
+    "modalite": "IRM",
+    "region": "plexus brachial",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "IRM",
+      "de l'épaule et du bras",
+      "irm",
+      "plexus brachial"
+    ],
+    "formes_orales": [
+      "une IRM du plexus brachial",
+      "une IRM de l'épaule et du bras"
+    ],
+    "confusions_frequentes": [
+      "EX_153"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_153",
+    "nom_examen": "IRM du plexus brachial avec injection",
+    "modalite": "IRM",
+    "region": "plexus brachial",
+    "lateralite_applicable": "oui",
+    "avec_injection": "oui",
+    "mots_cles": [
+      "IRM",
+      "de l'épaule et du bras",
+      "irm",
+      "plexus brachial",
+      "injection",
+      "produit de contraste"
+    ],
+    "formes_orales": [
+      "une IRM du plexus brachial avec injection",
+      "une IRM de l'épaule et du bras avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_152"
+    ],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_154",
+    "nom_examen": "Angioscanner thoracique",
+    "modalite": "Scanner",
+    "region": "thorax",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "angioscanner thoracique",
+      "scanner",
+      "thorax"
+    ],
+    "formes_orales": [
+      "un angioscanner du thorax",
+      "un scanner des vaisseaux du thorax"
+    ],
+    "confusions_frequentes": [
+      "EX_001"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_155",
+    "nom_examen": "Angioscanner cérébral",
+    "modalite": "Scanner",
+    "region": "cerveau",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "angioscanner cérébral",
+      "cerveau",
+      "scanner"
+    ],
+    "formes_orales": [
+      "un angioscanner cérébral",
+      "un scanner des vaisseaux du cerveau"
+    ],
+    "confusions_frequentes": [
+      "EX_102",
+      "EX_160"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_156",
+    "nom_examen": "Angioscanner des membres inférieurs",
+    "modalite": "Scanner",
+    "region": "jambes",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "angioscanner des membres inférieurs",
+      "jambes",
+      "scanner"
+    ],
+    "formes_orales": [
+      "un angioscanner des jambes",
+      "un scanner des artères des jambes"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_157",
+    "nom_examen": "Scanner cardiaque coronarien",
+    "modalite": "Scanner",
+    "region": "cardiaque",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "cardiaque",
+      "scanner",
+      "scanner cardiaque coronarien"
+    ],
+    "formes_orales": [
+      "un scanner des coronaires",
+      "un scanner du coeur"
+    ],
+    "confusions_frequentes": [
+      "EX_055",
+      "EX_148",
+      "EX_173"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_158",
+    "nom_examen": "Uroscanner",
+    "modalite": "Scanner",
+    "region": "reins",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "reins",
+      "scanner",
+      "uroscanner"
+    ],
+    "formes_orales": [
+      "un uroscanner",
+      "un scanner des reins et des voies urinaires"
+    ],
+    "confusions_frequentes": [
+      "EX_041",
+      "EX_177"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_159",
+    "nom_examen": "Coloscanner",
+    "modalite": "Scanner",
+    "region": "côlon",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "coloscanner",
+      "côlon",
+      "scanner"
+    ],
+    "formes_orales": [
+      "un coloscanner",
+      "un scanner du côlon"
+    ],
+    "confusions_frequentes": [
+      "EX_179"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_160",
+    "nom_examen": "Angio-IRM cérébrale",
+    "modalite": "IRM",
+    "region": "cerveau",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "angio-irm cérébrale",
+      "cerveau",
+      "irm"
+    ],
+    "formes_orales": [
+      "une angio-IRM cérébrale",
+      "une IRM des vaisseaux du cerveau"
+    ],
+    "confusions_frequentes": [
+      "EX_062",
+      "EX_155"
+    ],
+    "duree_min": 45,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_161",
+    "nom_examen": "Cholangio-IRM",
+    "modalite": "IRM",
+    "region": "foie",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "cholangio-irm",
+      "foie",
+      "irm"
+    ],
+    "formes_orales": [
+      "une cholangio-IRM",
+      "une IRM des voies biliaires"
+    ],
+    "confusions_frequentes": [
+      "EX_043"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_162",
+    "nom_examen": "Entéro-IRM",
+    "modalite": "IRM",
+    "region": "intestin",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "entéro-irm",
+      "intestin",
+      "irm"
+    ],
+    "formes_orales": [
+      "une entéro-IRM",
+      "une IRM de l'intestin"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 50,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_163",
+    "nom_examen": "Mammographie de dépistage",
+    "modalite": "Mammographie",
+    "region": "sein",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "mammographie",
+      "mammographie de dépistage",
+      "sein"
+    ],
+    "formes_orales": [
+      "une mammographie de dépistage",
+      "une mammo de dépistage"
+    ],
+    "confusions_frequentes": [
+      "EX_038",
+      "EX_146"
+    ],
+    "duree_min": 20,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_164",
+    "nom_examen": "Mammographie diagnostique",
+    "modalite": "Mammographie",
+    "region": "sein",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "mammographie",
+      "mammographie diagnostique",
+      "sein"
+    ],
+    "formes_orales": [
+      "une mammographie diagnostique",
+      "une mammo diagnostique"
+    ],
+    "confusions_frequentes": [
+      "EX_038",
+      "EX_146"
+    ],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_165",
+    "nom_examen": "Mammographie avec échographie",
+    "modalite": "Mammographie",
+    "region": "sein",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "mammographie",
+      "mammographie avec échographie",
+      "sein"
+    ],
+    "formes_orales": [
+      "une mammographie avec une écho",
+      "une mammo et une écho des seins"
+    ],
+    "confusions_frequentes": [
+      "EX_038",
+      "EX_146"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_166",
+    "nom_examen": "Mammographie avec tomosynthèse",
+    "modalite": "Mammographie",
+    "region": "sein",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "mammographie",
+      "mammographie avec tomosynthèse",
+      "sein"
+    ],
+    "formes_orales": [
+      "une mammographie avec tomosynthèse",
+      "une mammo en 3D"
+    ],
+    "confusions_frequentes": [
+      "EX_038",
+      "EX_146"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_167",
+    "nom_examen": "Ostéodensitométrie rachis et hanche",
+    "modalite": "Densitométrie",
+    "region": "os",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "densitométrie",
+      "os",
+      "ostéodensitométrie rachis et hanche"
+    ],
+    "formes_orales": [
+      "une ostéodensitométrie",
+      "une densitométrie osseuse"
+    ],
+    "confusions_frequentes": [
+      "EX_171"
+    ],
+    "duree_min": 20,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_168",
+    "nom_examen": "Ostéodensitométrie corps entier",
+    "modalite": "Densitométrie",
+    "region": "os",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "densitométrie",
+      "os",
+      "ostéodensitométrie corps entier"
+    ],
+    "formes_orales": [
+      "une ostéodensitométrie du corps entier",
+      "une densitométrie osseuse du corps entier"
+    ],
+    "confusions_frequentes": [
+      "EX_171"
+    ],
+    "duree_min": 25,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_169",
+    "nom_examen": "Panoramique dentaire",
+    "modalite": "Radiographie",
+    "region": "dents",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "dents",
+      "panoramique dentaire",
+      "radiographie"
+    ],
+    "formes_orales": [
+      "un panoramique dentaire",
+      "une radio des dents"
+    ],
+    "confusions_frequentes": [
+      "EX_100"
+    ],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_170",
+    "nom_examen": "Téléradiographie du crâne",
+    "modalite": "Radiographie",
+    "region": "crâne",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "crâne",
+      "radiographie",
+      "téléradiographie du crâne"
+    ],
+    "formes_orales": [
+      "une téléradiographie du crâne",
+      "une téléradio du crâne"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 10,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_171",
+    "nom_examen": "Scintigraphie osseuse",
+    "modalite": "Médecine nucléaire",
+    "region": "os",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "médecine nucléaire",
+      "os",
+      "scintigraphie osseuse"
+    ],
+    "formes_orales": [
+      "une scintigraphie osseuse",
+      "une scintigraphie des os"
+    ],
+    "confusions_frequentes": [
+      "EX_167",
+      "EX_168"
+    ],
+    "duree_min": 60,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_172",
+    "nom_examen": "Scintigraphie thyroïdienne",
+    "modalite": "Médecine nucléaire",
+    "region": "thyroïde",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "médecine nucléaire",
+      "scintigraphie thyroïdienne",
+      "thyroïde"
+    ],
+    "formes_orales": [
+      "une scintigraphie thyroïdienne",
+      "une scintigraphie de la thyroïde"
+    ],
+    "confusions_frequentes": [
+      "EX_036"
+    ],
+    "duree_min": 45,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_173",
+    "nom_examen": "Scintigraphie myocardique",
+    "modalite": "Médecine nucléaire",
+    "region": "cardiaque",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "cardiaque",
+      "médecine nucléaire",
+      "scintigraphie myocardique"
+    ],
+    "formes_orales": [
+      "une scintigraphie myocardique",
+      "une scintigraphie du coeur"
+    ],
+    "confusions_frequentes": [
+      "EX_055",
+      "EX_148",
+      "EX_157"
+    ],
+    "duree_min": 90,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_174",
+    "nom_examen": "TEP-scanner",
+    "modalite": "Médecine nucléaire",
+    "region": "corps entier",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "corps entier",
+      "médecine nucléaire",
+      "tep-scanner"
+    ],
+    "formes_orales": [
+      "un TEP-scanner",
+      "un PET scan"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 90,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_175",
+    "nom_examen": "Arthrographie de l'épaule",
+    "modalite": "Radiologie spécialisée",
+    "region": "épaule",
+    "lateralite_applicable": "oui",
+    "avec_injection": "non",
+    "mots_cles": [
+      "arthrographie de l'épaule",
+      "radiologie spécialisée",
+      "épaule"
+    ],
+    "formes_orales": [
+      "une arthrographie de l'épaule"
+    ],
+    "confusions_frequentes": [
+      "EX_016",
+      "EX_045",
+      "EX_088",
+      "EX_124"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_176",
+    "nom_examen": "Hystérosalpingographie",
+    "modalite": "Radiologie spécialisée",
+    "region": "utérus",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "hystérosalpingographie",
+      "radiologie spécialisée",
+      "utérus"
+    ],
+    "formes_orales": [
+      "une hystérosalpingographie",
+      "une radio de l'utérus"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 30,
+    "consigne_logistique": "aucune"
+  },
+  {
+    "id_examen": "EX_177",
+    "nom_examen": "Urographie intraveineuse",
+    "modalite": "Radiologie spécialisée",
+    "region": "reins",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "radiologie spécialisée",
+      "reins",
+      "urographie intraveineuse"
+    ],
+    "formes_orales": [
+      "une urographie intraveineuse",
+      "une radio des reins avec injection"
+    ],
+    "confusions_frequentes": [
+      "EX_041",
+      "EX_158"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_178",
+    "nom_examen": "Transit oeso-gastro-duodénal",
+    "modalite": "Radiologie spécialisée",
+    "region": "estomac",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "estomac",
+      "radiologie spécialisée",
+      "transit oeso-gastro-duodénal"
+    ],
+    "formes_orales": [
+      "un transit oeso-gastro-duodénal",
+      "un TOGD"
+    ],
+    "confusions_frequentes": [],
+    "duree_min": 30,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_179",
+    "nom_examen": "Lavement baryté",
+    "modalite": "Radiologie spécialisée",
+    "region": "côlon",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "côlon",
+      "lavement baryté",
+      "radiologie spécialisée"
+    ],
+    "formes_orales": [
+      "un lavement baryté",
+      "une radio du côlon"
+    ],
+    "confusions_frequentes": [
+      "EX_159"
+    ],
+    "duree_min": 40,
+    "consigne_logistique": "à jeun"
+  },
+  {
+    "id_examen": "EX_180",
+    "nom_examen": "Cystographie",
+    "modalite": "Radiologie spécialisée",
+    "region": "vessie",
+    "lateralite_applicable": "non",
+    "avec_injection": "non",
+    "mots_cles": [
+      "cystographie",
+      "radiologie spécialisée",
+      "vessie"
+    ],
+    "formes_orales": [
+      "une cystographie",
+      "une radio de la vessie"
+    ],
+    "confusions_frequentes": [
+      "EX_042"
+    ],
+    "duree_min": 30,
+    "consigne_logistique": "aucune"
+  }
+]
