@@ -1,0 +1,255 @@
+﻿id_phrase;texte;intention;action_attendue;id_examen;modalite;region;lateralite;ambigue;candidats;frustration;type_formulation;sous_type;split;fichier_audio;langue
+PH_001;Je suis déjà passé par trois menus, je veux un humain.;autre_humain;transfert_humain;;;;na;0;;1;standard;frustration_systeme;train;audio/audio_019.wav;fr
+PH_002;Je cherche un rendez-vous pour une IRM de la cheville avec injection, côté droit le plus tôt possible. Je n'en peux plus.;nouveau_rdv;qualifier_examen;EX_129;IRM;cheville;droite;0;;1;standard;;train;;fr
+PH_003;J'ai très mal depuis hier, est-ce que c'est grave ?;autre_humain;transfert_humain;;;;na;0;;0;standard;gravite;train;;fr
+PH_004;J'ai rendez-vous pour une radio du dos mercredi, je voudrais le reporter à la semaine prochaine.;rdv_existant;agent_virtuel_agenda;EX_008;Radiographie;rachis entier;na;0;;0;standard;;train;;fr
+PH_005;Bonjour, il me faut une radio du poignet, côté gauche, c'est possible cette semaine ?;nouveau_rdv;qualifier_examen;EX_020;Radiographie;poignet;gauche;0;;0;familiere;;train;;fr
+PH_006;Passez-moi quelqu'un, je ne veux pas parler à une machine.;autre_humain;transfert_humain;;;;na;0;;1;standard;demande_humain;train;;fr
+PH_007;Bonjour, je voudrais prendre rendez-vous pour une radiographie du thorax.;nouveau_rdv;qualifier_examen;EX_001;Radiographie;thorax;na;0;;0;standard;;train;;fr
+PH_008;Mon médecin m'a prescrit un scan du poignet, des deux côtés. Quand puis-je venir ?;nouveau_rdv;qualifier_examen;EX_090;Scanner;poignet;bilaterale;0;;0;familiere;;train;;fr
+PH_009;Je voudrais prendre rendez-vous pour un examen du coude.;nouveau_rdv;clarification;;;coude;na;1;EX_018|EX_096|EX_132;0;vague_region;;train;;fr
+PH_010;Allô, c'est pour une IRM du cerveau avec injection, vous pouvez m'inscrire ?;nouveau_rdv;qualifier_examen;EX_103;IRM;cerveau;na;0;;0;standard;;train;;fr
+PH_011;Mon fils a besoin d'un examen, qui doit signer l'autorisation ?;autre_humain;transfert_humain;;;;na;0;;0;standard;administratif;train;;fr
+PH_012;C'est pour une radiographie du visage, j'ai déjà l'ordonnance.;nouveau_rdv;qualifier_examen;EX_024;Radiographie;massif facial;na;0;;0;synonyme;;train;audio/audio_007.wav;fr
+PH_013;J'ai un rendez-vous pour une échographie de la thyroïde mercredi et je voudrais vérifier l'adresse.;rdv_existant;agent_virtuel_agenda;EX_036;Échographie;thyroïde;na;0;;0;standard;;train;;fr
+PH_014;Encore une fois, mon médecin m'a prescrit un scanner de l'épaule, côté droit. Quand puis-je venir ?;nouveau_rdv;qualifier_examen;EX_088;Scanner;épaule;droite;0;;1;standard;;train;;fr
+PH_015;Franchement, j'en ai assez. C'est pour une radio des côtes, j'ai déjà l'ordonnance.;nouveau_rdv;qualifier_examen;EX_023;Radiographie;côtes;na;0;;1;familiere;;train;;fr
+PH_016;Je voudrais déplacer mon rendez-vous de mercredi. C'est quand même pas compliqué !;rdv_existant;agent_virtuel_agenda;;;;na;0;;1;standard;;train;;fr
+PH_017;Y a-t-il un délai d'attente pour une mammographie ?;info_generale;faq_rag;;;;na;0;;0;standard;;train;;fr
+PH_018;Je cherche un rendez-vous pour une échographie obstétricale avec Doppler le plus tôt possible.;nouveau_rdv;qualifier_examen;EX_061;Échographie;doppler obstétrical;na;0;;0;standard;;train;;fr
+PH_019;Mon rendez-vous de jeudi est-il toujours maintenu ?;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;train;;fr
+PH_020;Allô, c'est pour une IRM du cou avec injection, vous pouvez m'inscrire ?;nouveau_rdv;qualifier_examen;EX_151;IRM;cou;na;0;;0;standard;;train;;fr
+PH_021;Je suis enceinte, est-ce que je peux passer ce scanner ?;autre_humain;transfert_humain;;;;na;0;;0;standard;securite_pre_examen;train;;fr
+PH_022;Je cherche un rendez-vous pour une mammographie diagnostique le plus tôt possible.;nouveau_rdv;qualifier_examen;EX_164;Mammographie;sein;non_precisee;0;;0;standard;;train;;fr
+PH_023;Il y a une erreur sur ma facture, je voudrais la faire corriger.;autre_humain;transfert_humain;;;;na;0;;0;standard;facturation;train;;fr
+PH_024;Bonjour, il me faut une radiographie des sinus, c'est possible cette semaine ?;nouveau_rdv;qualifier_examen;EX_004;Radiographie;sinus;na;0;;0;standard;;train;;fr
+PH_025;Pouvez-vous me confirmer l'heure de mon rendez-vous de lundi ?;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;train;audio/audio_037.wav;fr
+PH_026;Bonjour, je voudrais prendre rendez-vous pour une radio des dents.;nouveau_rdv;qualifier_examen;EX_169;Radiographie;dents;na;0;;0;synonyme;;train;audio/audio_013.wav;fr
+PH_027;C'est pour un scan du ventre avec injection, j'ai déjà l'ordonnance.;nouveau_rdv;qualifier_examen;EX_067;Scanner;abdomen;na;0;;0;familiere;;train;;fr
+PH_028;Mon médecin m'a prescrit un scanner du cou avec injection. Quand puis-je venir ?;nouveau_rdv;qualifier_examen;EX_099;Scanner;cou;na;0;;0;standard;;train;;fr
+PH_029;Est-ce possible d'avancer mon rendez-vous de la semaine prochaine ?;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;train;;fr
+PH_030;Je voudrais réserver une IRM du sein avec injection, des deux côtés, plutôt en fin de journée. Je n'en peux plus.;nouveau_rdv;qualifier_examen;EX_147;IRM;sein;bilaterale;0;;1;synonyme;;train;;fr
+PH_031;Mon médecin m'a prescrit un scan abdomino-pelvien. Quand puis-je venir ?;nouveau_rdv;qualifier_examen;EX_068;Scanner;abdomen-pelvis;na;0;;0;familiere;;train;;fr
+PH_032;Je voudrais le compte rendu de mon examen pour mon médecin traitant.;autre_humain;transfert_humain;;;;na;0;;0;standard;administratif;train;;fr
+PH_033;Combien de temps dure une écho de l'épaule ? Je perds mon temps, là.;info_generale;faq_rag;EX_045;Échographie;épaule;na;0;;1;standard;;train;;fr
+PH_034;Je cherche un rendez-vous pour une IRM de la colonne entière avec injection le plus tôt possible.;nouveau_rdv;qualifier_examen;EX_119;IRM;rachis entier;na;0;;0;synonyme;;train;;fr
+PH_035;J'appelle pour une IRM de la cheville, côté gauche, vous avez des disponibilités ? Ça devient ridicule.;nouveau_rdv;qualifier_examen;EX_128;IRM;cheville;gauche;0;;1;standard;;train;;fr
+PH_036;Je voudrais prendre rendez-vous pour un examen du thorax.;nouveau_rdv;clarification;;;thorax;na;1;EX_001|EX_064|EX_154;0;vague_region;;train;;fr
+PH_037;Bonjour, il me faut un scan du rachis dorsal, c'est possible cette semaine ?;nouveau_rdv;qualifier_examen;EX_080;Scanner;rachis dorsal;na;0;;0;familiere;;train;;fr
+PH_038;Bonsoir, je souhaite un rendez-vous pour un scan de la cheville, des deux côtés, de préférence demain.;nouveau_rdv;qualifier_examen;EX_086;Scanner;cheville;bilaterale;0;;0;familiere;;train;audio/audio_021.wav;fr
+PH_039;Bonsoir, je souhaite un rendez-vous pour une échographie endovaginale, de préférence la semaine prochaine. Je perds mon temps, là.;nouveau_rdv;qualifier_examen;EX_058;Échographie;endovaginale;na;0;;1;standard;;train;;fr
+PH_040;Combien de temps faut-il pour recevoir les résultats ?;info_generale;faq_rag;;;;na;0;;0;standard;;train;audio/audio_038.wav;fr
+PH_041;Je souhaite un remboursement pour un rendez-vous annulé par vos services.;autre_humain;transfert_humain;;;;na;0;;1;standard;facturation;train;;fr
+PH_042;Bonjour, il me faut une IRM de la main avec injection, côté droit, c'est possible cette semaine ? C'est quand même pas compliqué !;nouveau_rdv;qualifier_examen;EX_137;IRM;main;droite;0;;1;standard;;train;;fr
+PH_043;Allô, c'est pour une échographie de grossesse du deuxième trimestre, vous pouvez m'inscrire ?;nouveau_rdv;qualifier_examen;EX_034;Échographie;obstétricale 2T;na;0;;0;standard;;train;;fr
+PH_044;J'ai des prothèses métalliques, est-ce un problème pour l'IRM ?;autre_humain;transfert_humain;;;;na;0;;0;standard;securite_pre_examen;train;;fr
+PH_045;Je cherche un rendez-vous pour une IRM de la colonne entière le plus tôt possible. Vous allez enfin me comprendre ?;nouveau_rdv;qualifier_examen;EX_118;IRM;rachis entier;na;0;;1;synonyme;;train;;fr
+PH_046;Mon rendez-vous de samedi est-il toujours maintenu ?;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;train;audio/audio_026.wav;fr
+PH_047;Vous pouvez me recommander un bon restaurant ?;autre_humain;transfert_humain;;;;na;0;;0;standard;hors_sujet;train;;fr
+PH_048;Bonjour, je voudrais prendre rendez-vous pour une écho des ganglions du cou.;nouveau_rdv;qualifier_examen;EX_037;Échographie;cou;na;0;;0;familiere;;train;;fr
+PH_049;C'est pour une échographie avec Doppler veineux des jambes, des deux côtés, j'ai déjà l'ordonnance.;nouveau_rdv;qualifier_examen;EX_051;Échographie;doppler veineux;bilaterale;0;;0;standard;;train;;fr
+PH_050;Je voudrais prendre rendez-vous pour une écho.;nouveau_rdv;clarification;;Échographie;;na;1;modalite:Échographie;0;vague_modalite;;train;;fr
+PH_051;Je voudrais prendre rendez-vous pour un examen de la cheville.;nouveau_rdv;clarification;;;cheville;na;1;EX_014|EX_048|EX_086|EX_128;0;vague_region;;train;;fr
+PH_052;Bonjour, il me faut une IRM du plexus brachial avec injection, côté gauche, c'est possible cette semaine ?;nouveau_rdv;qualifier_examen;EX_153;IRM;plexus brachial;gauche;0;;0;standard;;train;;fr
+PH_053;Je n'arrive pas à me faire comprendre, c'est insupportable.;autre_humain;transfert_humain;;;;na;0;;1;standard;frustration_systeme;train;;fr
+PH_054;Faut-il être à jeun pour une IRM de la cheville ?;info_generale;faq_rag;EX_128;IRM;cheville;na;0;;0;standard;;train;;fr
+PH_055;Je voudrais savoir si mon rendez-vous de mercredi est bien enregistré.;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;train;audio/audio_029.wav;fr
+PH_056;Bonsoir, je souhaite un rendez-vous pour une mammo et une écho des seins, de préférence la semaine prochaine.;nouveau_rdv;qualifier_examen;EX_165;Mammographie;sein;na;0;;0;synonyme;;train;;fr
+PH_057;J'ai perdu ma convocation, pouvez-vous me la renvoyer ?;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;train;audio/audio_030.wav;fr
+PH_058;Comment puis-je récupérer mes images et mon compte rendu ?;info_generale;faq_rag;;;;na;0;;0;standard;;train;;fr
+PH_059;Est-ce que le centre est fermé pendant les jours fériés ? Vous allez enfin me comprendre ?;info_generale;faq_rag;;;;na;0;;1;standard;;train;;fr
+PH_060;Je serai en retard pour mon rendez-vous de mardi, j'arrive dans vingt minutes.;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;train;;fr
+PH_061;Je voudrais prendre rendez-vous pour un scanner.;nouveau_rdv;clarification;;Scanner;;na;1;modalite:Scanner;0;vague_modalite;;train;;fr
+PH_062;Quel est le tarif d'une échographie ?;info_generale;faq_rag;;;;na;0;;0;standard;;train;;fr
+PH_063;Mon médecin m'a prescrit une radio de la main, des deux côtés. Quand puis-je venir ?;nouveau_rdv;qualifier_examen;EX_021;Radiographie;main;bilaterale;0;;0;familiere;;train;;fr
+PH_064;Je voudrais changer l'heure de mon rendez-vous pour une IRM du coeur.;rdv_existant;agent_virtuel_agenda;EX_148;IRM;cardiaque;na;0;;0;standard;;train;;fr
+PH_065;J'appelle pour une IRM de la hanche avec injection, côté droit, vous avez des disponibilités ?;nouveau_rdv;qualifier_examen;EX_127;IRM;hanche;droite;0;;0;standard;;train;;fr
+PH_066;Bonjour, il me faut un scanner du pied avec injection, des deux côtés, c'est possible cette semaine ?;nouveau_rdv;qualifier_examen;EX_095;Scanner;pied;bilaterale;0;;0;standard;;train;;fr
+PH_067;Bonsoir, je souhaite un rendez-vous pour une radiographie du talon, côté droit, de préférence jeudi.;nouveau_rdv;qualifier_examen;EX_029;Radiographie;calcanéum;droite;0;;0;synonyme;;train;;fr
+PH_068;Je voudrais modifier mes coordonnées dans mon dossier.;autre_humain;transfert_humain;;;;na;0;;0;standard;administratif;train;;fr
+PH_069;Bonsoir, je souhaite un rendez-vous pour un scan du rachis dorsal avec injection, de préférence après-demain.;nouveau_rdv;qualifier_examen;EX_081;Scanner;rachis dorsal;na;0;;0;familiere;;train;;fr
+PH_070;Je suis allergique au produit de contraste, qu'est-ce que je fais ?;autre_humain;transfert_humain;;;;na;0;;0;standard;securite_pre_examen;train;;fr
+PH_071;Il me faut un examen du foie, vous pouvez m'aider ?;nouveau_rdv;clarification;;;foie;na;1;EX_043|EX_161;0;vague_region;;train;audio/audio_028.wav;fr
+PH_072;Bonjour, il me faut une scintigraphie osseuse, c'est possible cette semaine ?;nouveau_rdv;qualifier_examen;EX_171;Médecine nucléaire;os;na;0;;0;standard;;train;;fr
+PH_073;Je voudrais réserver un scan du massif facial avec injection, plutôt en fin de journée.;nouveau_rdv;qualifier_examen;EX_077;Scanner;massif facial;na;0;;0;familiere;;train;;fr
+PH_074;Il me faut un examen mammaire, vous pouvez m'aider ?;nouveau_rdv;clarification;;;sein;na;1;EX_038|EX_146|EX_163|EX_164|EX_165|EX_166;0;vague_region;;train;;fr
+PH_075;Est-ce que je peux venir accompagné ?;info_generale;faq_rag;;;;na;0;;0;standard;;train;;fr
+PH_076;Allô, c'est pour une IRM de l'hypophyse, vous pouvez m'inscrire ? Je perds mon temps, là.;nouveau_rdv;qualifier_examen;EX_104;IRM;hypophyse;na;0;;1;standard;;train;;fr
+PH_077;C'est pour une mammo en 3D, j'ai déjà l'ordonnance.;nouveau_rdv;qualifier_examen;EX_166;Mammographie;sein;na;0;;0;synonyme;;train;;fr
+PH_078;Je voudrais parler à une vraie personne.;autre_humain;transfert_humain;;;;na;0;;0;standard;demande_humain;train;;fr
+PH_079;Mon médecin m'a prescrit une échographie du coeur. Quand puis-je venir ? Je n'en peux plus.;nouveau_rdv;qualifier_examen;EX_055;Échographie;cardiaque;na;0;;1;standard;;train;;fr
+PH_080;C'est incroyable, personne ne me répond. Est-ce que vous faites une échographie de la thyroïde dans votre centre ?;info_generale;faq_rag;EX_036;Échographie;thyroïde;na;0;;1;standard;;train;audio/audio_017.wav;fr
+PH_081;Combien de temps dure un scan de l'épaule avec injection ?;info_generale;faq_rag;EX_089;Scanner;épaule;na;0;;0;standard;;train;;fr
+PH_082;J'ai un rendez-vous pour une IRM du poignet vendredi et je voudrais vérifier l'adresse.;rdv_existant;agent_virtuel_agenda;EX_134;IRM;poignet;na;0;;0;standard;;train;;fr
+PH_083;Je veux faire une réclamation concernant ma dernière visite.;autre_humain;transfert_humain;;;;na;0;;1;standard;reclamation;train;audio/audio_005.wav;fr
+PH_084;Vous n'écoutez pas ! Est-ce que le centre dispose d'un scanner et d'une IRM ?;info_generale;faq_rag;;;;na;0;;1;standard;;train;;fr
+PH_085;Est-ce que l'examen est dangereux pour mon bébé ?;autre_humain;transfert_humain;;;;na;0;;0;standard;securite_pre_examen;train;;fr
+PH_086;Allô, c'est pour une scintigraphie thyroïdienne, vous pouvez m'inscrire ?;nouveau_rdv;qualifier_examen;EX_172;Médecine nucléaire;thyroïde;na;0;;0;standard;;train;;fr
+PH_087;Arrêtez de me poser les mêmes questions, c'est épuisant.;autre_humain;transfert_humain;;;;na;0;;1;standard;frustration_systeme;train;audio/audio_020.wav;fr
+PH_088;Pouvez-vous me confirmer l'heure de mon rendez-vous de mardi ?;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;train;;fr
+PH_089;Est-ce que vous faites une IRM du genou dans votre centre ?;info_generale;faq_rag;EX_122;IRM;genou;na;0;;0;standard;;train;;fr
+PH_090;Combien de temps dure une radio du thorax ?;info_generale;faq_rag;EX_001;Radiographie;thorax;na;0;;0;standard;;train;;fr
+PH_091;Est-ce que vous faites des examens pour les enfants ?;info_generale;faq_rag;;;;na;0;;0;standard;;train;;fr
+PH_092;Je voudrais parler à un conseiller, s'il vous plaît.;autre_humain;transfert_humain;;;;na;0;;0;standard;demande_humain;train;;fr
+PH_093;J'appelle pour une IRM des conduits auditifs, vous avez des disponibilités ?;nouveau_rdv;qualifier_examen;EX_108;IRM;oreille;na;0;;0;standard;;train;;fr
+PH_094;Pouvez-vous me confirmer l'heure de mon rendez-vous de mercredi ?;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;train;;fr
+PH_095;Je dois annuler mon rendez-vous de mercredi matin.;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;train;audio/audio_035.wav;fr
+PH_096;Ça ne marche pas, votre système est nul.;autre_humain;transfert_humain;;;;na;0;;1;standard;frustration_systeme;train;audio/audio_015.wav;fr
+PH_097;Est-ce que vous faites un scan du dos avec injection dans votre centre ?;info_generale;faq_rag;;Scanner;rachis lombaire;na;1;EX_081|EX_083;0;standard;;train;;fr
+PH_098;Je n'ai pas reçu le SMS de confirmation de mon rendez-vous. Ça devient ridicule.;rdv_existant;agent_virtuel_agenda;;;;na;0;;1;standard;;train;;fr
+PH_099;Allô, c'est pour une IRM du cerveau, vous pouvez m'inscrire ?;nouveau_rdv;qualifier_examen;EX_102;IRM;cerveau;na;0;;0;standard;;train;audio/audio_039.wav;fr
+PH_100;J'ai un rendez-vous pour un scanner du crâne après-demain et je voudrais vérifier l'adresse.;rdv_existant;agent_virtuel_agenda;EX_062;Scanner;cerveau;na;0;;0;standard;;train;;fr
+PH_101;Est-ce possible d'avancer mon rendez-vous de mardi ?;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;train;;fr
+PH_102;J'ai reçu mes résultats, pouvez-vous m'expliquer ce qu'ils veulent dire ?;autre_humain;transfert_humain;;;;na;0;;0;standard;resultats;train;;fr
+PH_103;Y a-t-il une salle d'attente pour les accompagnants ?;info_generale;faq_rag;;;;na;0;;0;standard;;train;;fr
+PH_104;Je voudrais prendre rendez-vous pour une IRM. Vous allez enfin me comprendre ?;nouveau_rdv;clarification;;IRM;;na;1;modalite:IRM;1;vague_modalite;;train;;fr
+PH_105;Est-ce que vous faites un scan du cou dans votre centre ?;info_generale;faq_rag;EX_098;Scanner;cou;na;0;;0;standard;;train;;fr
+PH_106;Ça fait trois fois que je répète : Je voudrais savoir si mon rendez-vous de vendredi est bien enregistré.;rdv_existant;agent_virtuel_agenda;;;;na;0;;1;standard;;train;;fr
+PH_107;C'est pour un scanner des rochers avec injection, j'ai déjà l'ordonnance.;nouveau_rdv;qualifier_examen;EX_075;Scanner;oreille;na;0;;0;standard;;train;;fr
+PH_108;C'est incroyable, personne ne me répond. Est-ce que je peux laisser mon sac pendant l'examen ?;info_generale;faq_rag;;;;na;0;;1;standard;;train;;fr
+PH_109;Y a-t-il une préparation particulière pour une ostéodensitométrie du corps entier ?;info_generale;faq_rag;EX_168;Densitométrie;os;na;0;;0;standard;;train;;fr
+PH_110;Bonjour, il me faut une IRM de la main, côté droit, c'est possible cette semaine ?;nouveau_rdv;qualifier_examen;EX_136;IRM;main;droite;0;;0;standard;;train;;fr
+PH_111;Bonsoir, je souhaite un rendez-vous pour un scanner des reins et des voies urinaires, de préférence samedi.;nouveau_rdv;qualifier_examen;EX_158;Scanner;reins;na;0;;0;synonyme;;train;;fr
+PH_112;Est-ce que vous faites une radio des côtes dans votre centre ?;info_generale;faq_rag;EX_023;Radiographie;côtes;na;0;;0;standard;;train;;fr
+PH_113;Allô, c'est pour un scan du dos, vous pouvez m'inscrire ?;nouveau_rdv;clarification;;Scanner;rachis lombaire;na;1;EX_080|EX_082;0;ambigue;;train;;fr
+PH_114;Est-ce que vous avez un numéro WhatsApp ? Je perds mon temps, là.;info_generale;faq_rag;;;;na;0;;1;standard;;train;;fr
+PH_115;Faut-il être à jeun pour une radio du poignet ?;info_generale;faq_rag;EX_020;Radiographie;poignet;na;0;;0;standard;;train;;fr
+PH_116;Mon médecin m'a prescrit une IRM de la hanche. Quand puis-je venir ?;nouveau_rdv;qualifier_examen;EX_126;IRM;hanche;non_precisee;0;;0;standard;;train;;fr
+PH_117;Je voudrais savoir si mon rendez-vous de samedi est bien enregistré.;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;train;;fr
+PH_118;Vous n'écoutez pas ! J'ai un rendez-vous pour un scanner des poumons après-demain et je voudrais vérifier l'adresse.;rdv_existant;agent_virtuel_agenda;EX_064;Scanner;thorax;na;0;;1;standard;;train;;fr
+PH_119;Allô, c'est pour un scan des sinus avec injection, vous pouvez m'inscrire ?;nouveau_rdv;qualifier_examen;EX_073;Scanner;sinus;na;0;;0;familiere;;train;;fr
+PH_120;Mon médecin m'a prescrit un scan de l'abdomen. Quand puis-je venir ? Vous allez enfin me comprendre ?;nouveau_rdv;qualifier_examen;EX_066;Scanner;abdomen;na;0;;1;familiere;;train;;fr
+PH_121;Y a-t-il une préparation particulière pour une écho testiculaire ?;info_generale;faq_rag;EX_039;Échographie;testicules;na;0;;0;standard;;train;;fr
+PH_122;Pardon, pouvez-vous répéter la dernière phrase ?;autre_humain;transfert_humain;;;;na;0;;0;standard;correction_polie;train;;fr
+PH_123;Je voudrais réserver une IRM des vaisseaux du cerveau, plutôt en fin de journée. Je perds mon temps, là.;nouveau_rdv;qualifier_examen;EX_160;IRM;cerveau;na;0;;1;synonyme;;train;;fr
+PH_124;Je voudrais réserver une radiographie de la cheville, côté gauche, plutôt en fin de journée.;nouveau_rdv;qualifier_examen;EX_014;Radiographie;cheville;gauche;0;;0;standard;;train;;fr
+PH_125;Je voudrais réserver une radio de l'utérus, plutôt en fin de journée.;nouveau_rdv;qualifier_examen;EX_176;Radiologie spécialisée;utérus;na;0;;0;synonyme;;train;;fr
+PH_126;Écoutez, c'est la deuxième fois que j'appelle. Quel est le tarif d'une IRM chez vous ?;info_generale;faq_rag;;;;na;0;;1;standard;;train;;fr
+PH_127;Je voudrais réserver une radio du sternum, plutôt en fin de journée.;nouveau_rdv;qualifier_examen;EX_030;Radiographie;sternum;na;0;;0;familiere;;train;audio/audio_016.wav;fr
+PH_128;Mon médecin m'a prescrit une IRM du petit bassin avec injection. Quand puis-je venir ? Je n'en peux plus.;nouveau_rdv;qualifier_examen;EX_141;IRM;pelvis;na;0;;1;synonyme;;train;;fr
+PH_129;Combien de temps dure une radio du sternum ?;info_generale;faq_rag;EX_030;Radiographie;sternum;na;0;;0;standard;;train;audio/audio_033.wav;fr
+PH_130;Est-ce que les résultats montrent quelque chose d'anormal ?;autre_humain;transfert_humain;;;;na;0;;0;standard;resultats;train;audio/audio_006.wav;fr
+PH_131;Est-ce que vous faites une IRM des articulations sacro-iliaques dans votre centre ?;info_generale;faq_rag;EX_120;IRM;sacro-iliaques;na;0;;0;standard;;train;;fr
+PH_132;Je voudrais savoir si mon rendez-vous de après-demain est bien enregistré.;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;train;;fr
+PH_133;Franchement, c'est une perte de temps.;autre_humain;transfert_humain;;;;na;0;;1;standard;frustration_systeme;train;;fr
+PH_134;Vous me faites répéter pour rien, j'en ai assez.;autre_humain;transfert_humain;;;;na;0;;1;standard;frustration_systeme;train;;fr
+PH_135;C'est incroyable, personne ne me répond. Pouvez-vous me confirmer l'heure de mon rendez-vous de lundi ?;rdv_existant;agent_virtuel_agenda;;;;na;0;;1;standard;;train;;fr
+PH_136;Est-ce que vous acceptez la CNAM ?;info_generale;faq_rag;;;;na;0;;0;standard;;train;;fr
+PH_137;Je n'ai pas reçu le SMS de confirmation de mon rendez-vous.;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;train;;fr
+PH_138;Pouvez-vous me confirmer l'heure de mon rendez-vous de vendredi ?;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;train;;fr
+PH_139;Je cherche un rendez-vous pour une radiographie du sacrum et du coccyx le plus tôt possible.;nouveau_rdv;qualifier_examen;EX_027;Radiographie;sacrum-coccyx;na;0;;0;standard;;train;;fr
+PH_140;Mon médecin m'a prescrit une IRM du rachis lombaire. Quand puis-je venir ? Je perds mon temps, là.;nouveau_rdv;qualifier_examen;EX_116;IRM;rachis lombaire;na;0;;1;standard;;train;;fr
+PH_141;Mon médecin m'a prescrit une radio des reins avec injection. Quand puis-je venir ?;nouveau_rdv;qualifier_examen;EX_177;Radiologie spécialisée;reins;na;0;;0;synonyme;;train;;fr
+PH_142;Bonjour, c'est pour un scan, c'est possible ?;nouveau_rdv;clarification;;Scanner;;na;1;modalite:Scanner;0;vague_modalite;;train;;fr
+PH_143;Je voudrais changer l'heure de mon rendez-vous pour une IRM du foie.;rdv_existant;agent_virtuel_agenda;EX_144;IRM;abdomen;na;0;;0;standard;;train;;fr
+PH_144;C'est incroyable, personne ne me répond. Est-ce que vous faites une radiographie des cervicales dans votre centre ?;info_generale;faq_rag;EX_005;Radiographie;rachis cervical;na;0;;1;standard;;train;;fr
+PH_145;Mon rendez-vous de la semaine prochaine est-il toujours maintenu ?;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;train;audio/audio_003.wav;fr
+PH_146;Non, excusez-moi, je me suis mal exprimé, ce n'est pas ça.;autre_humain;transfert_humain;;;;na;0;;0;standard;correction_polie;train;;fr
+PH_147;Ça fait dix minutes que je tourne en rond, c'est inadmissible.;autre_humain;transfert_humain;;;;na;0;;1;standard;frustration_systeme;train;;fr
+PH_148;Combien de temps dure une IRM en général ?;info_generale;faq_rag;;;;na;0;;0;standard;;train;audio/audio_009.wav;fr
+PH_149;Est-ce qu'on peut payer en plusieurs fois ?;info_generale;faq_rag;;;;na;0;;0;standard;;train;;fr
+PH_150;Bonsoir, je souhaite un rendez-vous pour une radiographie des doigts, côté gauche, de préférence jeudi.;nouveau_rdv;qualifier_examen;EX_026;Radiographie;doigts;gauche;0;;0;standard;;train;;fr
+PH_151;Faut-il apporter mes anciens examens ?;info_generale;faq_rag;;;;na;0;;0;standard;;train;;fr
+PH_152;Allô, c'est pour un scanner du pied, vous pouvez m'inscrire ?;nouveau_rdv;qualifier_examen;EX_094;Scanner;pied;non_precisee;0;;0;standard;;train;;fr
+PH_153;Vous ne comprenez rien à ce que je dis !;autre_humain;transfert_humain;;;;na;0;;1;standard;frustration_systeme;val;;fr
+PH_154;Est-ce que je dois apporter l'ordonnance originale ?;info_generale;faq_rag;;;;na;0;;0;standard;;train;;fr
+PH_155;Pouvez-vous me confirmer l'heure de mon rendez-vous de demain ?;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;train;;fr
+PH_156;Je dois annuler mon rendez-vous de samedi matin.;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;train;;fr
+PH_157;Y a-t-il une préparation particulière pour un scan des sinus ? Vous allez enfin me comprendre ?;info_generale;faq_rag;EX_072;Scanner;sinus;na;0;;1;standard;;train;;fr
+PH_158;Combien de temps dure une IRM du coude avec injection ?;info_generale;faq_rag;EX_133;IRM;coude;na;0;;0;standard;;train;;fr
+PH_159;Franchement, j'en ai assez. Est-ce que vous prenez des rendez-vous le soir ?;info_generale;faq_rag;;;;na;0;;1;standard;;train;;fr
+PH_160;Je ne trouve pas mon dossier, pouvez-vous le chercher ?;autre_humain;transfert_humain;;;;na;0;;0;standard;administratif;train;;fr
+PH_161;Faut-il arriver en avance le jour du rendez-vous ?;info_generale;faq_rag;;;;na;0;;0;standard;;train;audio/audio_025.wav;fr
+PH_162;Quelle est la procédure pour prendre rendez-vous en ligne ?;info_generale;faq_rag;;;;na;0;;0;standard;;val;;fr
+PH_163;Je voudrais réserver une IRM du bassin, plutôt en fin de journée.;nouveau_rdv;qualifier_examen;EX_138;IRM;bassin;na;0;;0;standard;;train;audio/audio_014.wav;fr
+PH_164;Bonsoir, je souhaite un rendez-vous pour une IRM de la nuque, de préférence la semaine prochaine.;nouveau_rdv;qualifier_examen;EX_112;IRM;rachis cervical;na;0;;0;synonyme;;train;;fr
+PH_165;Franchement, j'en ai assez. C'est pour un scanner du cerveau, j'ai déjà l'ordonnance.;nouveau_rdv;qualifier_examen;EX_062;Scanner;cerveau;na;0;;1;standard;;train;audio/audio_034.wav;fr
+PH_166;Mon médecin m'a prescrit une radiographie de la tête. Quand puis-je venir ? Vous allez enfin me comprendre ?;nouveau_rdv;qualifier_examen;EX_003;Radiographie;crâne;na;0;;1;synonyme;;train;audio/audio_008.wav;fr
+PH_167;Franchement, j'en ai assez. Bonsoir, je souhaite un rendez-vous pour une écho du ventre, de préférence la semaine prochaine.;nouveau_rdv;qualifier_examen;EX_031;Échographie;abdomen;na;0;;1;familiere;;train;;fr
+PH_168;C'est incroyable, personne ne me répond. Je cherche un rendez-vous pour une IRM de la mâchoire le plus tôt possible.;nouveau_rdv;qualifier_examen;EX_110;IRM;mâchoire;na;0;;1;synonyme;;train;;fr
+PH_169;J'appelle pour une IRM du coeur avec injection, vous avez des disponibilités ?;nouveau_rdv;qualifier_examen;EX_149;IRM;cardiaque;na;0;;0;standard;;val;;fr
+PH_170;Est-ce que vous faites une IRM des seins dans votre centre ?;info_generale;faq_rag;EX_146;IRM;sein;na;0;;0;standard;;val;audio/audio_004.wav;fr
+PH_171;Bonjour, c'est pour une IRM, c'est possible ?;nouveau_rdv;clarification;;IRM;;na;1;modalite:IRM;0;vague_modalite;;val;;fr
+PH_172;Quel est le numéro du secrétariat ?;info_generale;faq_rag;;;;na;0;;0;standard;;val;;fr
+PH_173;Je vous l'ai déjà dit deux fois. Est-ce qu'il y a un parking près du centre ?;info_generale;faq_rag;;;;na;0;;1;standard;;train;;fr
+PH_174;Je voudrais savoir si mon rendez-vous de mardi est bien enregistré.;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;train;;fr
+PH_175;Écoutez, je vous ai déjà donné ma date de naissance deux fois.;autre_humain;transfert_humain;;;;na;0;;1;standard;frustration_systeme;val;audio/audio_010.wav;fr
+PH_176;Écoutez, c'est la deuxième fois que j'appelle. Je voudrais réserver un TOGD, plutôt en fin de journée.;nouveau_rdv;qualifier_examen;EX_178;Radiologie spécialisée;estomac;na;0;;1;synonyme;;train;;fr
+PH_177;Je serai en retard pour mon rendez-vous de samedi, j'arrive dans vingt minutes.;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;val;;fr
+PH_178;J'ai perdu ma convocation, pouvez-vous me la renvoyer ? Je n'en peux plus.;rdv_existant;agent_virtuel_agenda;;;;na;0;;1;standard;;train;;fr
+PH_179;Allô, c'est pour un scanner de la hanche, des deux côtés, vous pouvez m'inscrire ? Je n'en peux plus.;nouveau_rdv;qualifier_examen;EX_092;Scanner;hanche;bilaterale;0;;1;standard;;train;;fr
+PH_180;Il me faut un examen du rachis cervical, vous pouvez m'aider ?;nouveau_rdv;clarification;;;rachis cervical;na;1;EX_005|EX_078|EX_112;0;vague_region;;val;;fr
+PH_181;Combien de temps dure une échographie morphologique ?;info_generale;faq_rag;EX_034;Échographie;obstétricale 2T;na;0;;0;standard;;val;;fr
+PH_182;Vous n'écoutez pas ! J'appelle pour un scanner du thorax avec injection, vous avez des disponibilités ?;nouveau_rdv;qualifier_examen;EX_065;Scanner;thorax;na;0;;1;standard;;train;;fr
+PH_183;Je cherche un rendez-vous pour une densitométrie osseuse le plus tôt possible.;nouveau_rdv;qualifier_examen;EX_167;Densitométrie;os;na;0;;0;synonyme;;val;audio/audio_036.wav;fr
+PH_184;Allô, c'est pour un scanner des rochers, vous pouvez m'inscrire ? Je perds mon temps, là.;nouveau_rdv;qualifier_examen;EX_074;Scanner;oreille;na;0;;1;standard;;val;audio/audio_022.wav;fr
+PH_185;Est-ce possible d'avancer mon rendez-vous de lundi ?;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;val;;fr
+PH_186;Faut-il être à jeun pour un scan du cerveau avec injection ?;info_generale;faq_rag;EX_063;Scanner;cerveau;na;0;;0;standard;;val;;fr
+PH_187;Il me faut un examen de la main, vous pouvez m'aider ?;nouveau_rdv;clarification;;;main;na;1;EX_021|EX_136;0;vague_region;;val;;fr
+PH_188;Je voudrais réserver une IRM des conduits auditifs avec injection, plutôt en fin de journée.;nouveau_rdv;qualifier_examen;EX_109;IRM;oreille;na;0;;0;standard;;val;audio/audio_040.wav;fr
+PH_189;Pouvez-vous me dire quelle est la meilleure clinique pour une opération ?;autre_humain;transfert_humain;;;;na;0;;0;standard;hors_sujet;train;audio/audio_011.wav;fr
+PH_190;J'ai un rendez-vous pour une écho avec Doppler veineux des jambes vendredi et je voudrais vérifier l'adresse.;rdv_existant;agent_virtuel_agenda;EX_051;Échographie;doppler veineux;na;0;;0;standard;;val;;fr
+PH_191;C'est pour un scanner du côlon, j'ai déjà l'ordonnance.;nouveau_rdv;qualifier_examen;EX_159;Scanner;côlon;na;0;;0;synonyme;;val;;fr
+PH_192;Je voudrais savoir si mon rendez-vous de la semaine prochaine est bien enregistré.;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;val;;fr
+PH_193;Il me faut un examen du bassin, vous pouvez m'aider ?;nouveau_rdv;clarification;;;bassin;na;1;EX_009|EX_138;0;vague_region;;val;;fr
+PH_194;Ça fait trois fois que je répète : Est-ce que vous êtes ouverts le samedi ?;info_generale;faq_rag;;;;na;0;;1;standard;;train;;fr
+PH_195;C'est incroyable, personne ne me répond. J'ai un rendez-vous pour une IRM pelvienne vendredi et je voudrais vérifier l'adresse.;rdv_existant;agent_virtuel_agenda;EX_140;IRM;pelvis;na;0;;1;standard;;train;;fr
+PH_196;Bonjour, je voudrais prendre rendez-vous pour une radio du dos.;nouveau_rdv;clarification;;Radiographie;rachis lombaire;na;1;EX_006|EX_007|EX_008;0;ambigue;;val;;fr
+PH_197;Bonjour, je voudrais prendre rendez-vous pour une IRM du pied.;nouveau_rdv;qualifier_examen;EX_130;IRM;pied;non_precisee;0;;0;standard;;val;;fr
+PH_198;Vous n'écoutez pas ! Je cherche un rendez-vous pour un scan du crâne avec injection le plus tôt possible.;nouveau_rdv;qualifier_examen;EX_063;Scanner;cerveau;na;0;;1;familiere;;val;audio/audio_012.wav;fr
+PH_199;Je cherche un rendez-vous pour une écho avec Doppler de l'aorte abdominale le plus tôt possible. Ça devient ridicule.;nouveau_rdv;qualifier_examen;EX_054;Échographie;doppler aorte;na;0;;1;familiere;;val;;fr
+PH_200;Bonsoir, je souhaite un rendez-vous pour un scanner des vaisseaux du thorax, de préférence mardi.;nouveau_rdv;qualifier_examen;EX_154;Scanner;thorax;na;0;;0;synonyme;;val;;fr
+PH_201;Faut-il être à jeun pour une échographie des parties molles ?;info_generale;faq_rag;EX_044;Échographie;parties molles;na;0;;0;standard;;test;;fr
+PH_202;Mon médecin m'a prescrit une imagerie du cou, mais je ne sais pas laquelle.;nouveau_rdv;clarification;;;cou;na;1;EX_037|EX_098|EX_150;0;vague_region;;test;;fr
+PH_203;Non mais vraiment, vous m'écoutez quand je parle ?;autre_humain;transfert_humain;;;;na;0;;1;standard;frustration_systeme;val;audio/audio_001.wav;fr
+PH_204;J'ai rendez-vous pour un scan de la tête samedi, je voudrais le reporter à la semaine prochaine.;rdv_existant;agent_virtuel_agenda;EX_062;Scanner;cerveau;na;0;;0;standard;;val;;fr
+PH_205;Quel temps fait-il aujourd'hui ?;autre_humain;transfert_humain;;;;na;0;;0;standard;hors_sujet;val;;fr
+PH_206;Je cherche un rendez-vous pour une IRM du bassin avec injection le plus tôt possible.;nouveau_rdv;qualifier_examen;EX_139;IRM;bassin;na;0;;0;standard;;test;audio/audio_031.wav;fr
+PH_207;C'est la quatrième fois que je répète la même chose !;autre_humain;transfert_humain;;;;na;0;;1;standard;frustration_systeme;test;;fr
+PH_208;Il me faut un examen du cerveau, vous pouvez m'aider ? Vous allez enfin me comprendre ?;nouveau_rdv;clarification;;;cerveau;na;1;EX_062|EX_102|EX_155|EX_160;1;vague_region;;val;;fr
+PH_209;Où se trouve votre centre exactement ? Je n'en peux plus.;info_generale;faq_rag;;;;na;0;;1;standard;;train;;fr
+PH_210;Mon médecin hésite entre deux examens, lequel me conseillez-vous ?;autre_humain;transfert_humain;;;;na;0;;0;standard;pertinence;val;;fr
+PH_211;Bonjour, c'est pour une mammographie, c'est possible ?;nouveau_rdv;clarification;;Mammographie;;na;1;modalite:Mammographie;0;vague_modalite;;test;;fr
+PH_212;Je voudrais savoir si cet examen est vraiment nécessaire pour moi.;autre_humain;transfert_humain;;;;na;0;;0;standard;pertinence;val;;fr
+PH_213;Bonjour, c'est pour une échographie, c'est possible ?;nouveau_rdv;clarification;;Échographie;;na;1;modalite:Échographie;0;vague_modalite;;test;;fr
+PH_214;C'est incroyable, personne ne me répond. Je voudrais réserver une IRM du coude, côté droit, plutôt en fin de journée.;nouveau_rdv;qualifier_examen;EX_132;IRM;coude;droite;0;;1;standard;;val;;fr
+PH_215;Allô, c'est pour une IRM du coeur, vous pouvez m'inscrire ?;nouveau_rdv;qualifier_examen;EX_148;IRM;cardiaque;na;0;;0;standard;;test;;fr
+PH_216;Je voudrais changer l'heure de mon rendez-vous pour une angio-IRM cérébrale. Je perds mon temps, là.;rdv_existant;agent_virtuel_agenda;EX_160;IRM;cerveau;na;0;;1;standard;;train;;fr
+PH_217;Je voudrais prendre rendez-vous pour un examen de l'abdomen.;nouveau_rdv;clarification;;;abdomen;na;1;EX_002|EX_031|EX_066|EX_144;0;vague_region;;test;;fr
+PH_218;Est-ce que vous faites une radiographie du visage dans votre centre ?;info_generale;faq_rag;EX_024;Radiographie;massif facial;na;0;;0;standard;;test;;fr
+PH_219;J'ai un pacemaker, est-ce que je peux faire une IRM ?;autre_humain;transfert_humain;;;;na;0;;0;standard;securite_pre_examen;val;audio/audio_027.wav;fr
+PH_220;Je prends des anticoagulants, dois-je arrêter avant l'examen ?;autre_humain;transfert_humain;;;;na;0;;0;standard;securite_pre_examen;test;;fr
+PH_221;Je cherche un rendez-vous pour une radiographie de l'épaule, des deux côtés le plus tôt possible.;nouveau_rdv;qualifier_examen;EX_016;Radiographie;épaule;bilaterale;0;;0;standard;;test;;fr
+PH_222;J'ai rendez-vous pour une échographie des artères des jambes jeudi, je voudrais le reporter à la semaine prochaine. Je perds mon temps, là.;rdv_existant;agent_virtuel_agenda;EX_052;Échographie;doppler artériel;na;0;;1;standard;;val;;fr
+PH_223;Franchement, j'en ai assez. Quels sont vos horaires d'ouverture ?;info_generale;faq_rag;;;;na;0;;1;standard;;val;audio/audio_002.wav;fr
+PH_224;Je veux parler au médecin radiologue.;autre_humain;transfert_humain;;;;na;0;;0;standard;demande_humain;test;;fr
+PH_225;Je vous l'ai déjà dit deux fois. Combien de temps dure un scanner ?;info_generale;faq_rag;;;;na;0;;1;standard;;val;audio/audio_023.wav;fr
+PH_226;Combien de temps dure une IRM du petit bassin avec injection ?;info_generale;faq_rag;EX_141;IRM;pelvis;na;0;;0;standard;;test;;fr
+PH_227;Je voudrais réserver une IRM pelvienne, plutôt en fin de journée.;nouveau_rdv;qualifier_examen;EX_140;IRM;pelvis;na;0;;0;standard;;test;;fr
+PH_228;Est-ce possible d'avancer mon rendez-vous de demain ?;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;val;;fr
+PH_229;C'est incroyable, personne ne me répond. Y a-t-il une préparation particulière pour une IRM des conduits auditifs ?;info_generale;faq_rag;EX_108;IRM;oreille;na;0;;1;standard;;val;;fr
+PH_230;On m'a facturé deux fois le même examen, c'est inadmissible.;autre_humain;transfert_humain;;;;na;0;;1;standard;facturation;test;;fr
+PH_231;Je voudrais changer l'heure de mon rendez-vous pour un scan abdomino-pelvien avec injection.;rdv_existant;agent_virtuel_agenda;EX_069;Scanner;abdomen-pelvis;na;0;;0;standard;;test;;fr
+PH_232;Quels sont les risques des rayons pour moi ?;autre_humain;transfert_humain;;;;na;0;;0;standard;securite_pre_examen;test;;fr
+PH_233;Le centre est-il accessible aux personnes à mobilité réduite ? Ça devient ridicule.;info_generale;faq_rag;;;;na;0;;1;standard;;test;;fr
+PH_234;Comment obtenir une facture pour ma mutuelle ? Je n'en peux plus.;info_generale;faq_rag;;;;na;0;;1;standard;;test;;fr
+PH_235;Je voudrais réserver une IRM de la mâchoire avec injection, plutôt en fin de journée.;nouveau_rdv;qualifier_examen;EX_111;IRM;mâchoire;na;0;;0;synonyme;;test;;fr
+PH_236;Bonjour, c'est pour une radio, c'est possible ?;nouveau_rdv;clarification;;Radiographie;;na;1;modalite:Radiographie;0;vague_modalite;;test;;fr
+PH_237;Est-ce que mon cas est urgent, vous pouvez me le dire ?;autre_humain;transfert_humain;;;;na;0;;0;standard;gravite;test;audio/audio_032.wav;fr
+PH_238;Ça fait trois fois que je répète : Bonjour, il me faut une radio du bras, c'est possible cette semaine ?;nouveau_rdv;qualifier_examen;EX_017;Radiographie;bras;non_precisee;0;;1;familiere;;test;;fr
+PH_239;Je dois annuler mon rendez-vous de mardi matin.;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;test;audio/audio_018.wav;fr
+PH_240;Je voudrais réserver une radio de l'avant-bras, des deux côtés, plutôt en fin de journée.;nouveau_rdv;qualifier_examen;EX_019;Radiographie;avant-bras;bilaterale;0;;0;familiere;;test;;fr
+PH_241;Est-ce possible d'avancer mon rendez-vous de après-demain ?;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;test;;fr
+PH_242;Mon rendez-vous de mercredi est-il toujours maintenu ? C'est quand même pas compliqué !;rdv_existant;agent_virtuel_agenda;;;;na;0;;1;standard;;test;;fr
+PH_243;Y a-t-il une préparation particulière pour une IRM de la hanche avec injection ?;info_generale;faq_rag;EX_127;IRM;hanche;na;0;;0;standard;;test;;fr
+PH_244;Bonjour, je voudrais prendre rendez-vous pour une IRM de la prostate avec injection. Vous allez enfin me comprendre ?;nouveau_rdv;qualifier_examen;EX_143;IRM;prostate;na;0;;1;standard;;test;;fr
+PH_245;Combien de temps dure une mammo en 3D ? C'est quand même pas compliqué !;info_generale;faq_rag;EX_166;Mammographie;sein;na;0;;1;standard;;test;;fr
+PH_246;Je voudrais réserver un scan du poignet avec injection, côté droit, plutôt en fin de journée. Ça devient ridicule.;nouveau_rdv;qualifier_examen;EX_091;Scanner;poignet;droite;0;;1;familiere;;test;;fr
+PH_247;Je dois annuler mon rendez-vous de demain matin.;rdv_existant;agent_virtuel_agenda;;;;na;0;;0;standard;;test;;fr
+PH_248;Allô, c'est pour une IRM du rachis cervical avec injection, vous pouvez m'inscrire ?;nouveau_rdv;qualifier_examen;EX_113;IRM;rachis cervical;na;0;;0;standard;;test;;fr
+PH_249;Quels moyens de paiement acceptez-vous ?;info_generale;faq_rag;;;;na;0;;0;standard;;test;;fr
+PH_250;C'est incroyable, personne ne me répond. Pouvez-vous me confirmer l'heure de mon rendez-vous de après-demain ?;rdv_existant;agent_virtuel_agenda;;;;na;0;;1;standard;;test;audio/audio_024.wav;fr
+PH_251;Quels documents dois-je apporter le jour de l'examen ?;info_generale;faq_rag;;;;na;0;;0;standard;;test;;fr
+PH_252;Je voudrais prendre rendez-vous pour un examen du coeur. Ça devient ridicule.;nouveau_rdv;clarification;;;cardiaque;na;1;EX_055|EX_148|EX_157|EX_173;1;vague_region;;test;;fr
+PH_253;J'ai rendez-vous pour une radio du bras après-demain, je voudrais le reporter à la semaine prochaine.;rdv_existant;agent_virtuel_agenda;EX_017;Radiographie;bras;na;0;;0;standard;;test;;fr
+PH_254;Je cherche un rendez-vous pour un scanner du coude avec injection, des deux côtés le plus tôt possible. Vous allez enfin me comprendre ?;nouveau_rdv;qualifier_examen;EX_097;Scanner;coude;bilaterale;0;;1;standard;;test;;fr
