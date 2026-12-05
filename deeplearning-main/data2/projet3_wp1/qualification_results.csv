@@ -1,0 +1,13 @@
+﻿jeu;methode;n;exactitude;exactitude_si_decide;question_fermee;f1_macro;f1_nouveau_rdv;f1_rdv_existant;f1_info_generale;f1_autre_humain;rappel_medical;n_medical;ms_par_phrase
+test;regles;39;1.0;1.0;0.0;1.0;1.0;1.0;1.0;1.0;1.0;3;0.102
+test;tfidf_logreg_sans_garde_fou;39;0.59;1.0;0.41;0.65;0.867;0.833;0.615;0.286;0.0;3;3.147
+test;tfidf_logreg;39;0.667;1.0;0.333;0.779;0.867;0.833;0.615;0.8;1.0;3;2.77
+test;hybride;39;1.0;1.0;0.0;1.0;1.0;1.0;1.0;1.0;1.0;3;0.107
+libre_dev;regles;28;1.0;1.0;0.0;1.0;1.0;1.0;1.0;1.0;1.0;6;0.064
+libre_dev;tfidf_logreg_sans_garde_fou;28;0.036;1.0;0.964;0.045;0.0;0.0;0.0;0.182;0.0;6;2.843
+libre_dev;tfidf_logreg;28;0.286;1.0;0.714;0.222;0.0;0.0;0.0;0.889;1.0;6;2.014
+libre_dev;hybride;28;1.0;1.0;0.0;1.0;1.0;1.0;1.0;1.0;1.0;6;0.086
+libre_test;regles;31;0.871;0.964;0.097;0.906;0.923;0.909;0.833;0.957;1.0;6;0.061
+libre_test;tfidf_logreg_sans_garde_fou;31;0.065;1.0;0.935;0.134;0.0;0.286;0.25;0.0;0.0;6;3.429
+libre_test;tfidf_logreg;31;0.29;1.0;0.71;0.328;0.0;0.286;0.25;0.778;1.0;6;2.182
+libre_test;hybride;31;0.871;0.964;0.097;0.906;0.923;0.909;0.833;0.957;1.0;6;0.368

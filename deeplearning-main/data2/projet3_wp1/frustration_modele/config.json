@@ -1,0 +1,9 @@
+{
+  "modele_embeddings": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "dimension": 384,
+  "couche_cachee": 64,
+  "seuil": 0.85,
+  "seuil_fort": 0.9,
+  "lissage": 0.5,
+  "seuil_lexique": 2
+}

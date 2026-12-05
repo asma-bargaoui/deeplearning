@@ -1,0 +1,241 @@
+﻿voice_source;model;fichier_audio;quality;texte_reference;transcription;word_errors;reference_words;wer;seconds
+espeak-ng;tiny;audio/audio_001.wav;clean;Non mais vraiment, vous m'écoutez quand je parle ?;Non, même vraiment, vous m'écoutez quand je parle.;1;9;0.1111;1.05
+espeak-ng;tiny;audio/audio_002.wav;clean;Franchement, j'en ai assez. Quels sont vos horaires d'ouverture ?;Enfin, je m'en ai assez. Quelle soupe au moment, tu m'entends-tu ?;11;11;1.0;1.2
+espeak-ng;tiny;audio/audio_003.wav;clean;Mon rendez-vous de la semaine prochaine est-il toujours maintenu ?;Mouran des voldrassement, au chenet et le touchau matou.;11;11;1.0;1.62
+espeak-ng;tiny;audio/audio_004.wav;clean;Est-ce que vous faites une IRM des seins dans votre centre ?;Est-ce que vous faites l'Union Mbps à non-bought à saur-t-on ?;10;12;0.8333;1.41
+espeak-ng;tiny;audio/audio_005.wav;degraded;Je veux faire une réclamation concernant ma dernière visite.;Je peux terminer la maillon pour être dans ma main et bien venir.;11;9;1.2222;1.22
+espeak-ng;tiny;audio/audio_006.wav;degraded;Est-ce que les résultats montrent quelque chose d'anormal ?;Et que les nuis amaux, quels que chants n'en mâles.;10;10;1.0;1.43
+espeak-ng;tiny;audio/audio_007.wav;degraded;C'est pour une radiographie du visage, j'ai déjà l'ordonnance.;C'est pour une marie au marie du minage et des hains d'eau dans le monde.;12;12;1.0;1.3
+espeak-ng;tiny;audio/audio_008.wav;degraded;Mon médecin m'a prescrit une radiographie de la tête. Quand puis-je venir ? Vous allez enfin me comprendre ?;Montmédoo ça m'a prescrit une radio rapide de la pêche. Quand Greece m'a dit, Montmédoo m'a dit mon femme coupant.;16;19;0.8421;2.85
+espeak-ng;tiny;audio/audio_009.wav;degraded;Combien de temps dure une IRM en général ?;Pour bien de t'en vue, rien aimerait les râles.;9;8;1.125;0.86
+espeak-ng;tiny;audio/audio_010.wav;clean;Écoutez, je vous ai déjà donné ma date de naissance deux fois.;et côté je vous mets des gens dans les mânaques de naissance de pouvoir.;10;12;0.8333;1.17
+espeak-ng;tiny;audio/audio_011.wav;clean;Pouvez-vous me dire quelle est la meilleure clinique pour une opération ?;Poumèngu me dînes quelle est la meilleure clinique pour une opération.;3;12;0.25;0.85
+espeak-ng;tiny;audio/audio_012.wav;clean;Vous n'écoutez pas ! Je cherche un rendez-vous pour un scan du crâne avec injection le plus tôt possible.;Vous n'écoutez pas, je sais que je n'en gagne ou pour un scram de crème à mec un action de plus tôt pour ceine.;17;20;0.85;0.89
+espeak-ng;tiny;audio/audio_013.wav;clean;Bonjour, je voudrais prendre rendez-vous pour une radio des dents.;Bonjour, je m'ocrépente un gai m'occupe du magi au gai no;11;11;1.0;1.18
+espeak-ng;tiny;audio/audio_014.wav;clean;Je voudrais réserver une IRM du bassin, plutôt en fin de journée.;Je voudrais mêner mes liens même du bassin, plutôt en fin de journée.;4;12;0.3333;0.82
+espeak-ng;tiny;audio/audio_015.wav;clean;Ça ne marche pas, votre système est nul.;Ça ne marche pas, mon système est nure.;2;8;0.25;0.73
+espeak-ng;tiny;audio/audio_016.wav;clean;Je voudrais réserver une radio du sternum, plutôt en fin de journée.;Je voudrais même même un ragne au buster norme, plutôt en fin de journée.;7;12;0.5833;0.86
+espeak-ng;tiny;audio/audio_017.wav;clean;C'est incroyable, personne ne me répond. Est-ce que vous faites une échographie de la thyroïde dans votre centre ?;Cet un quoi arble, pèvres en ne me réploi, est que vous faites une échographie de ratinoïd dans votre site.;11;20;0.55;1.55
+espeak-ng;tiny;audio/audio_018.wav;clean;Je dois annuler mon rendez-vous de mardi matin.;Je dois parler des mots en qu'est-vous de marque-y matin.;8;9;0.8889;1.12
+espeak-ng;tiny;audio/audio_019.wav;very degraded;Je suis déjà passé par trois menus, je veux un humain.;Juste l'idée de la faix-a-a-a, la menou, je veux pas de la durée.;15;11;1.3636;1.27
+espeak-ng;tiny;audio/audio_020.wav;clean;Arrêtez de me poser les mêmes questions, c'est épuisant.;Arrêtez de me pomer les mêmes casques, je sais que tu as pris moi.;9;10;0.9;0.82
+espeak-ng;tiny;audio/audio_021.wav;clean;Bonsoir, je souhaite un rendez-vous pour un scan de la cheville, des deux côtés, de préférence demain.;Bonsoir, je souhaiter en aimer pour un scan de la chamele, d'être la courte, de préférence de me.;11;18;0.6111;0.87
+espeak-ng;tiny;audio/audio_022.wav;clean;Allô, c'est pour un scanner des rochers, vous pouvez m'inscrire ? Je perds mon temps, là.;A l'eau, c'est bonneur, c'est bonneur, bonneur, c'est bonneur, c'est bonneur. J'ai fait mon temps, là.;17;17;1.0;4.35
+espeak-ng;tiny;audio/audio_023.wav;very degraded;Je vous l'ai déjà dit deux fois. Combien de temps dure un scanner ?;Il y a un moment donné à l'hide de toi, au milieu de ton huit-là, t'as peur.;19;14;1.3571;1.25
+espeak-ng;tiny;audio/audio_024.wav;clean;C'est incroyable, personne ne me répond. Pouvez-vous me confirmer l'heure de mon rendez-vous de après-demain ?;7. 3. Père son ne me répou. Poumé moumé moufé mérir de moure en débloit de la prédema.;16;20;0.8;1.73
+espeak-ng;tiny;audio/audio_025.wav;clean;Faut-il arriver en avance le jour du rendez-vous ?;Fort de l'année même en amance de joue du manquet fou.;10;10;1.0;1.1
+espeak-ng;tiny;audio/audio_026.wav;degraded;Mon rendez-vous de samedi est-il toujours maintenu ?;Mon rendez-vous de Samdiapé au jour d'un eue.;6;9;0.6667;0.78
+espeak-ng;tiny;audio/audio_027.wav;clean;J'ai un pacemaker, est-ce que je peux faire une IRM ?;J'ai un pays maker, escale, j'ai eu profond, un gammem.;9;12;0.75;1.13
+espeak-ng;tiny;audio/audio_028.wav;clean;Il me faut un examen du foie, vous pouvez m'aider ?;Il me faut un être l'amandeefois, vous pouvez m'amander.;4;11;0.3636;0.77
+espeak-ng;tiny;audio/audio_029.wav;clean;Je voudrais savoir si mon rendez-vous de mercredi est bien enregistré.;Je vous n'rève à moi, c'est mon rendez-vous de même podium, je n'ai jamais un gesteur.;15;12;1.25;1.16
+espeak-ng;tiny;audio/audio_030.wav;clean;J'ai perdu ma convocation, pouvez-vous me la renvoyer ?;J'ai fait un vu ma convoque à si on, pour même au meurang en voyait.;13;10;1.3;1.2
+espeak-ng;tiny;audio/audio_031.wav;clean;Je cherche un rendez-vous pour une IRM du bassin avec injection le plus tôt possible.;Je chènes, je n'en n'en n'est pas pour le n'y a même le bassin à mec, avec si on repute au possible.;21;16;1.3125;1.38
+espeak-ng;tiny;audio/audio_032.wav;clean;Est-ce que mon cas est urgent, vous pouvez me le dire ?;Est que mon camé à Boudin, vous pouvez me revir.;6;12;0.5;1.01
+espeak-ng;tiny;audio/audio_033.wav;degraded;Combien de temps dure une radio du sternum ?;On vient de t'envure un arrière du phénom.;7;8;0.875;0.81
+espeak-ng;tiny;audio/audio_034.wav;clean;Franchement, j'en ai assez. C'est pour un scanner du cerveau, j'ai déjà l'ordonnance.;Franchement, j'en ai fait, c'est une escala vu pèvaux, j'ai déjà entendu.;8;17;0.4706;0.83
+espeak-ng;tiny;audio/audio_035.wav;degraded;Je dois annuler mon rendez-vous de mercredi matin.;Je dois m'a hul et mon en faisant le même oeuvre immacles.;10;9;1.1111;1.14
+espeak-ng;tiny;audio/audio_036.wav;clean;Je cherche un rendez-vous pour une densitométrie osseuse le plus tôt possible.;Je suis un grand gain au poule dans ce tomé-tri au service plus top enceine.;13;13;1.0;1.25
+espeak-ng;tiny;audio/audio_037.wav;clean;Pouvez-vous me confirmer l'heure de mon rendez-vous de lundi ?;Pour m'en mettre au fil mêle, de m'en hangant au blanc ni.;13;12;1.0833;1.24
+espeak-ng;tiny;audio/audio_038.wav;clean;Combien de temps faut-il pour recevoir les résultats ?;Pour mieux de t'en faut qu'il bouge se doit régler l'outar.;11;9;1.2222;0.8
+espeak-ng;tiny;audio/audio_039.wav;clean;Allô, c'est pour une IRM du cerveau, vous pouvez m'inscrire ?;A l'eau, c'est pour une hymne du cèn voe, pour mes masclareilles.;9;12;0.75;1.28
+espeak-ng;tiny;audio/audio_040.wav;clean;Je voudrais réserver une IRM des conduits auditifs avec injection, plutôt en fin de journée.;Je m'ocrêne et même bien, même des combimmons qui sont en mécanaxiaux plutôt en fin de journée.;11;15;0.7333;1.3
+gtts;tiny;audio/audio_001.wav;clean;Non mais vraiment, vous m'écoutez quand je parle ?;Non mais vraiment, vous m'écoutez quand je parle ?;0;9;0.0;0.75
+gtts;tiny;audio/audio_002.wav;clean;Franchement, j'en ai assez. Quels sont vos horaires d'ouverture ?;Franchement, j'en ai assez. Quelles sont vos horaires d'ouverture ?;1;11;0.0909;0.79
+gtts;tiny;audio/audio_003.wav;clean;Mon rendez-vous de la semaine prochaine est-il toujours maintenu ?;Mour rendez-vous de la semaine prochaine et t'ils toujours maintenues ?;5;11;0.4545;0.77
+gtts;tiny;audio/audio_004.wav;clean;Est-ce que vous faites une IRM des seins dans votre centre ?;Est-ce que vous faites une hérème des sains dans votre centre ?;2;12;0.1667;0.75
+gtts;tiny;audio/audio_005.wav;degraded;Je veux faire une réclamation concernant ma dernière visite.;Je vais faire une réclamation concernant ma dernière nuit.;2;9;0.2222;0.75
+gtts;tiny;audio/audio_006.wav;degraded;Est-ce que les résultats montrent quelque chose d'anormal ?;En ce que les résultats montrent quelque chose d'anormagne,;2;10;0.2;0.81
+gtts;tiny;audio/audio_007.wav;degraded;C'est pour une radiographie du visage, j'ai déjà l'ordonnance.;Pour une radio gratis du village, j'ai déjà leur demande.;7;12;0.5833;0.8
+gtts;tiny;audio/audio_008.wav;degraded;Mon médecin m'a prescrit une radiographie de la tête. Quand puis-je venir ? Vous allez enfin me comprendre ?;Mon m'est de ça ma prescri me radio gratis de la tête. Quand je venis, vous allez enfin me comprendre ?;11;19;0.5789;0.84
+gtts;tiny;audio/audio_009.wav;degraded;Combien de temps dure une IRM en général ?;Commun요 de ton durie est rémogené hal.;7;8;0.875;1.02
+gtts;tiny;audio/audio_010.wav;clean;Écoutez, je vous ai déjà donné ma date de naissance deux fois.;écoutez, je vous ai déjà donné ma date de naissance de foi;2;12;0.1667;0.75
+gtts;tiny;audio/audio_011.wav;clean;Pouvez-vous me dire quelle est la meilleure clinique pour une opération ?;Pouvez-vous me dire que l'est la meilleure clinique pour une opération.;2;12;0.1667;0.77
+gtts;tiny;audio/audio_012.wav;clean;Vous n'écoutez pas ! Je cherche un rendez-vous pour un scan du crâne avec injection le plus tôt possible.;Vous n'écoutez pas, je cherche à rendez-vous pour un scan du crâne avec un gestion le plus top possible.;4;20;0.2;0.87
+gtts;tiny;audio/audio_013.wav;clean;Bonjour, je voudrais prendre rendez-vous pour une radio des dents.;Bonjour, je voudrais prendre rendez-vous pour une radio dédance.;2;11;0.1818;0.82
+gtts;tiny;audio/audio_014.wav;clean;Je voudrais réserver une IRM du bassin, plutôt en fin de journée.;Je voudrais réserver une nuit à Rème du Basin, plutôt en fin de journée.;4;12;0.3333;0.8
+gtts;tiny;audio/audio_015.wav;clean;Ça ne marche pas, votre système est nul.;Ça ne marche pas, votre système est nul.;0;8;0.0;0.76
+gtts;tiny;audio/audio_016.wav;clean;Je voudrais réserver une radio du sternum, plutôt en fin de journée.;Je voudrais réserver une radio du sternum, plutôt en fin de journée.;0;12;0.0;0.8
+gtts;tiny;audio/audio_017.wav;clean;C'est incroyable, personne ne me répond. Est-ce que vous faites une échographie de la thyroïde dans votre centre ?;C'est incroyable, personne ne me réponds. Est-ce que vous faites une écographie de la tiroïbe dans votre centre ?;3;20;0.15;0.87
+gtts;tiny;audio/audio_018.wav;clean;Je dois annuler mon rendez-vous de mardi matin.;Je dois annuler mon rendez-vous de mardi matin.;0;9;0.0;0.8
+gtts;tiny;audio/audio_019.wav;very degraded;Je suis déjà passé par trois menus, je veux un humain.;J'ai aussi déjà passé d'accord, mais j'ai vu rien.;10;11;0.9091;0.81
+gtts;tiny;audio/audio_020.wav;clean;Arrêtez de me poser les mêmes questions, c'est épuisant.;Arrêtez de me poser les mêmes questions. C'était puissant.;2;10;0.2;0.8
+gtts;tiny;audio/audio_021.wav;clean;Bonsoir, je souhaite un rendez-vous pour un scan de la cheville, des deux côtés, de préférence demain.;Bonsoir, je souhaite un rendez-vous pour un scan de la chevi. Des deux côtés, de préférence demain.;1;18;0.0556;0.83
+gtts;tiny;audio/audio_022.wav;clean;Allô, c'est pour un scanner des rochers, vous pouvez m'inscrire ? Je perds mon temps, là.;Alors, c'est pour un scanner des roches. Vous pouvez m'inscrire. Je perds montant, là.;4;17;0.2353;0.81
+gtts;tiny;audio/audio_023.wav;very degraded;Je vous l'ai déjà dit deux fois. Combien de temps dure un scanner ?;J'ai vu les dégâts du coup, j'ai vu le sang du hôst-mère.;15;14;1.0714;1.18
+gtts;tiny;audio/audio_024.wav;clean;C'est incroyable, personne ne me répond. Pouvez-vous me confirmer l'heure de mon rendez-vous de après-demain ?;C'est incroyable. Personne ne me réponds. Pouvez-vous me confirmer l'heure de mon rendez-vous de après demain ?;1;20;0.05;0.88
+gtts;tiny;audio/audio_025.wav;clean;Faut-il arriver en avance le jour du rendez-vous ?;Faut qu'il arrivait en avance le jour durant des vous ?;4;10;0.4;0.78
+gtts;tiny;audio/audio_026.wav;degraded;Mon rendez-vous de samedi est-il toujours maintenu ?;Mon rendez-vous de sa médie et t'es toujours maintenu.;5;9;0.5556;0.78
+gtts;tiny;audio/audio_027.wav;clean;J'ai un pacemaker, est-ce que je peux faire une IRM ?;J'ai un pisse mécure, est-ce que je peux faire une éirème ?;3;12;0.25;0.82
+gtts;tiny;audio/audio_028.wav;clean;Il me faut un examen du foie, vous pouvez m'aider ?;Il me faut un examen du foie. Vous pouvez m'aider ?;0;11;0.0;0.79
+gtts;tiny;audio/audio_029.wav;clean;Je voudrais savoir si mon rendez-vous de mercredi est bien enregistré.;Je voudrais savoir si mon rendez-vous de mercredi et bien enregistrer.;2;12;0.1667;0.78
+gtts;tiny;audio/audio_030.wav;clean;J'ai perdu ma convocation, pouvez-vous me la renvoyer ?;J'ai perdu ma convocation. Pouvez-vous me la revoyer ?;1;10;0.1;0.83
+gtts;tiny;audio/audio_031.wav;clean;Je cherche un rendez-vous pour une IRM du bassin avec injection le plus tôt possible.;Je cherche un rendez-vous pour une hyérème du basin avec un géction le plus top possible.;5;16;0.3125;0.81
+gtts;tiny;audio/audio_032.wav;clean;Est-ce que mon cas est urgent, vous pouvez me le dire ?;Est-ce que mon cae est urgent ? Vous pouvez me le dire ?;1;12;0.0833;0.75
+gtts;tiny;audio/audio_033.wav;degraded;Combien de temps dure une radio du sternum ?;Tu n'y as pas de temps durant le radio du thermon ?;8;8;1.0;1.15
+gtts;tiny;audio/audio_034.wav;clean;Franchement, j'en ai assez. C'est pour un scanner du cerveau, j'ai déjà l'ordonnance.;Franchement, j'en ai assez. C'est pour un scanner du cerveau. J'ai déjà leur donnance.;2;17;0.1176;0.86
+gtts;tiny;audio/audio_035.wav;degraded;Je dois annuler mon rendez-vous de mercredi matin.;Je dois améliorer mon homebilly de mettre le débat.;6;9;0.6667;1.28
+gtts;tiny;audio/audio_036.wav;clean;Je cherche un rendez-vous pour une densitométrie osseuse le plus tôt possible.;Je cherche un rendez-vous pour une densité métrioseuse le plus top possible.;3;13;0.2308;0.89
+gtts;tiny;audio/audio_037.wav;clean;Pouvez-vous me confirmer l'heure de mon rendez-vous de lundi ?;Pouvez-vous me confirmer l'heure de Montrande et vous de l'Indi ?;4;12;0.3333;0.83
+gtts;tiny;audio/audio_038.wav;clean;Combien de temps faut-il pour recevoir les résultats ?;Combien de temps faut-il pour recevoir les résultats ?;0;9;0.0;0.98
+gtts;tiny;audio/audio_039.wav;clean;Allô, c'est pour une IRM du cerveau, vous pouvez m'inscrire ?;Allô, c'est pour une hyérème du cerveau. Vous pouvez m'inscrire.;1;12;0.0833;0.86
+gtts;tiny;audio/audio_040.wav;clean;Je voudrais réserver une IRM des conduits auditifs avec injection, plutôt en fin de journée.;Je voudrais réserver une vie à Rm des conduis auditifs avec un gestion, plutôt enfin de journée.;8;15;0.5333;0.97
+edge;tiny;audio/audio_001.wav;clean;Non mais vraiment, vous m'écoutez quand je parle ?;Non mais vraiment, vous m'écoutez quand je parle ?;0;9;0.0;0.88
+edge;tiny;audio/audio_002.wav;clean;Franchement, j'en ai assez. Quels sont vos horaires d'ouverture ?;Franchement, j'en ai assez. Quelles sont vos horaires d'ouverture ?;1;11;0.0909;0.93
+edge;tiny;audio/audio_003.wav;clean;Mon rendez-vous de la semaine prochaine est-il toujours maintenu ?;Mon rendez-vous de la semaine prochaine et t'ils toujours maintenues ?;4;11;0.3636;0.84
+edge;tiny;audio/audio_004.wav;clean;Est-ce que vous faites une IRM des seins dans votre centre ?;Est-ce que vous faites une iraime des sains dans votre centre ?;2;12;0.1667;0.85
+edge;tiny;audio/audio_005.wav;degraded;Je veux faire une réclamation concernant ma dernière visite.;Je veux faire une réclamation concernant ma dernière visite.;0;9;0.0;0.78
+edge;tiny;audio/audio_006.wav;degraded;Est-ce que les résultats montrent quelque chose d'anormal ?;Est-ce que les résultats montrent quelque chose d'un normal ?;2;10;0.2;0.82
+edge;tiny;audio/audio_007.wav;degraded;C'est pour une radiographie du visage, j'ai déjà l'ordonnance.;C'est pour une radiographie du visage, j'ai déjà l'ordonnance.;0;12;0.0;0.9
+edge;tiny;audio/audio_008.wav;degraded;Mon médecin m'a prescrit une radiographie de la tête. Quand puis-je venir ? Vous allez enfin me comprendre ?;Mon médecin a prescrit une radiographie de la tête. Quand je venir, vous allez enfin me comprendre.;2;19;0.1053;0.95
+edge;tiny;audio/audio_009.wav;degraded;Combien de temps dure une IRM en général ?;combien de temps d'urinière à manger n'est ral ?;7;8;0.875;1.11
+edge;tiny;audio/audio_010.wav;clean;Écoutez, je vous ai déjà donné ma date de naissance deux fois.;Écoutez, je vous ai déjà donné ma date de naissance de foi.;2;12;0.1667;0.82
+edge;tiny;audio/audio_011.wav;clean;Pouvez-vous me dire quelle est la meilleure clinique pour une opération ?;Pouvez-vous me dire qu'elle est la meilleure clinique pour une opération ?;2;12;0.1667;0.79
+edge;tiny;audio/audio_012.wav;clean;Vous n'écoutez pas ! Je cherche un rendez-vous pour un scan du crâne avec injection le plus tôt possible.;Vous n'écoutez pas. Je cherche un rendez-vous pour un scan du crâne avec un gestion le plus top possible.;3;20;0.15;0.89
+edge;tiny;audio/audio_013.wav;clean;Bonjour, je voudrais prendre rendez-vous pour une radio des dents.;Bonjour, je voudrais prendre rendez-vous pour une radio déda.;2;11;0.1818;0.9
+edge;tiny;audio/audio_014.wav;clean;Je voudrais réserver une IRM du bassin, plutôt en fin de journée.;Je voudrais réserver une iraime du bassin plutôt enfin de journée.;3;12;0.25;0.88
+edge;tiny;audio/audio_015.wav;clean;Ça ne marche pas, votre système est nul.;Ça ne marche pas votre système et nul.;1;8;0.125;0.74
+edge;tiny;audio/audio_016.wav;clean;Je voudrais réserver une radio du sternum, plutôt en fin de journée.;Je voudrais réserver une radio du stérenom plutôt enfin de journée.;3;12;0.25;0.79
+edge;tiny;audio/audio_017.wav;clean;C'est incroyable, personne ne me répond. Est-ce que vous faites une échographie de la thyroïde dans votre centre ?;C'est incroyable, personne ne me réponds. Est-ce que vous faites une écographie de la tiroïde dans votre centre ?;3;20;0.15;0.88
+edge;tiny;audio/audio_018.wav;clean;Je dois annuler mon rendez-vous de mardi matin.;Je dois annuler mon rendez-vous de Mardi Mata.;1;9;0.1111;0.75
+edge;tiny;audio/audio_019.wav;very degraded;Je suis déjà passé par trois menus, je veux un humain.;Je suis déjà passé par premier, je veux un moment.;3;11;0.2727;0.75
+edge;tiny;audio/audio_020.wav;clean;Arrêtez de me poser les mêmes questions, c'est épuisant.;Arrêtez de me poser les mêmes questions, c'était plus en.;3;10;0.3;0.76
+edge;tiny;audio/audio_021.wav;clean;Bonsoir, je souhaite un rendez-vous pour un scan de la cheville, des deux côtés, de préférence demain.;Bonsoir, je souhaite un rendez-vous pour un scan de la cheville, des deux côtés de préférence demain.;0;18;0.0;0.84
+edge;tiny;audio/audio_022.wav;clean;Allô, c'est pour un scanner des rochers, vous pouvez m'inscrire ? Je perds mon temps, là.;Allô, c'est pour un scanner des roches, vous pouvez m'inscrire. Je perds mon temps, là.;1;17;0.0588;0.82
+edge;tiny;audio/audio_023.wav;very degraded;Je vous l'ai déjà dit deux fois. Combien de temps dure un scanner ?;Je vous l'ai déjà dit de quoi. Comment vient de prendre du rins caméra ?;8;14;0.5714;0.79
+edge;tiny;audio/audio_024.wav;clean;C'est incroyable, personne ne me répond. Pouvez-vous me confirmer l'heure de mon rendez-vous de après-demain ?;C'est incroyable, personne ne me réponds. Pouvez-vous me confirmer leur demande et vous de après demain ?;6;20;0.3;0.89
+edge;tiny;audio/audio_025.wav;clean;Faut-il arriver en avance le jour du rendez-vous ?;Faut qu'il a arrivé en avance le jour durant des vaux ?;6;10;0.6;0.75
+edge;tiny;audio/audio_026.wav;degraded;Mon rendez-vous de samedi est-il toujours maintenu ?;Mont rendez-vous de samedi et t'ils toujours m'attonnent.;6;9;0.6667;0.77
+edge;tiny;audio/audio_027.wav;clean;J'ai un pacemaker, est-ce que je peux faire une IRM ?;J'ai un pèse méqueur, est-ce que je peux faire une irème ?;3;12;0.25;0.76
+edge;tiny;audio/audio_028.wav;clean;Il me faut un examen du foie, vous pouvez m'aider ?;Il me faut un examin du foie, vous pouvez m'aider.;1;11;0.0909;0.77
+edge;tiny;audio/audio_029.wav;clean;Je voudrais savoir si mon rendez-vous de mercredi est bien enregistré.;Je voudrais savoir si mon rendez-vous de mercredi est bien enregistré.;0;12;0.0;0.76
+edge;tiny;audio/audio_030.wav;clean;J'ai perdu ma convocation, pouvez-vous me la renvoyer ?;J'ai perdu ma convocation, pouvaient vous me la renvoyer.;1;10;0.1;0.76
+edge;tiny;audio/audio_031.wav;clean;Je cherche un rendez-vous pour une IRM du bassin avec injection le plus tôt possible.;Je cherche un rendez-vous pour une irène du bassin avec un gestion le plus top possible.;4;16;0.25;0.8
+edge;tiny;audio/audio_032.wav;clean;Est-ce que mon cas est urgent, vous pouvez me le dire ?;Est-ce que mon cae est urgent ? Vous pouvez me le dire ?;1;12;0.0833;0.79
+edge;tiny;audio/audio_033.wav;degraded;Combien de temps dure une radio du sternum ?;combien de temps d'une radio d'histername ?;3;8;0.375;0.76
+edge;tiny;audio/audio_034.wav;clean;Franchement, j'en ai assez. C'est pour un scanner du cerveau, j'ai déjà l'ordonnance.;Franchement, j'en ai assez. C'est pour un scanner du cerveau, j'ai déjà leur donnance.;2;17;0.1176;0.83
+edge;tiny;audio/audio_035.wav;degraded;Je dois annuler mon rendez-vous de mercredi matin.;Je dois annuler mon rendez-vous de mercredi matin.;0;9;0.0;0.76
+edge;tiny;audio/audio_036.wav;clean;Je cherche un rendez-vous pour une densitométrie osseuse le plus tôt possible.;Je cherche un rendez-vous pour une densité métrioseuse le plus tôt possible.;2;13;0.1538;0.86
+edge;tiny;audio/audio_037.wav;clean;Pouvez-vous me confirmer l'heure de mon rendez-vous de lundi ?;Pouvez-vous me confirmer l'heure de mon rendez-vous de l'indi ?;2;12;0.1667;0.83
+edge;tiny;audio/audio_038.wav;clean;Combien de temps faut-il pour recevoir les résultats ?;Combien de temps faut-ils pour recevoir les résultats ?;1;9;0.1111;0.78
+edge;tiny;audio/audio_039.wav;clean;Allô, c'est pour une IRM du cerveau, vous pouvez m'inscrire ?;Alors, c'est pour une irème du cerveau, vous pouvez m'inscrire.;2;12;0.1667;0.82
+edge;tiny;audio/audio_040.wav;clean;Je voudrais réserver une IRM des conduits auditifs avec injection, plutôt en fin de journée.;Je voudrais réserver une irène des conduises auditifs avec un gestion plutôt enfin de journée.;6;15;0.4;0.8
+espeak-ng;small;audio/audio_001.wav;clean;Non mais vraiment, vous m'écoutez quand je parle ?;Vous m'aiment vraiment, vous m'écoutez quand je parle.;3;9;0.3333;7.83
+espeak-ng;small;audio/audio_002.wav;clean;Franchement, j'en ai assez. Quels sont vos horaires d'ouverture ?;Fasmard, je ne sais pas. Qu'est-ce que vous vous mentez ?;12;11;1.0909;9.8
+espeak-ng;small;audio/audio_003.wav;clean;Mon rendez-vous de la semaine prochaine est-il toujours maintenu ?;Mouah, des voudre-là, c'est ben, au chêne, d'il tu joues, m'as-tu ?;15;11;1.3636;8.81
+espeak-ng;small;audio/audio_004.wav;clean;Est-ce que vous faites une IRM des seins dans votre centre ?;Est-ce que vous faites du nier avec ça dans votre sang ?;5;12;0.4167;8.56
+espeak-ng;small;audio/audio_005.wav;degraded;Je veux faire une réclamation concernant ma dernière visite.;Je veux faire une réclamation pour s'en avoir bien mis mis.;7;9;0.7778;7.6
+espeak-ng;small;audio/audio_006.wav;degraded;Est-ce que les résultats montrent quelque chose d'anormal ?;Est-ce que les rélu amont quelque chose d'anormal ?;2;10;0.2;6.14
+espeak-ng;small;audio/audio_007.wav;degraded;C'est pour une radiographie du visage, j'ai déjà l'ordonnance.;C'est pour une mario marquille du Mimaj, j'ai déjà l'endomance.;4;12;0.3333;6.17
+espeak-ng;small;audio/audio_008.wav;degraded;Mon médecin m'a prescrit une radiographie de la tête. Quand puis-je venir ? Vous allez enfin me comprendre ?;Vous m'élevez ça m'a prescrit une radio-rapide la tête. Quand j'menais, vous m'allais enfin me comprendre.;11;19;0.5789;6.5
+espeak-ng;small;audio/audio_009.wav;degraded;Combien de temps dure une IRM en général ?;Il y a de temps plus rume, généralement.;8;8;1.0;6.84
+espeak-ng;small;audio/audio_010.wav;clean;Écoutez, je vous ai déjà donné ma date de naissance deux fois.;Ecoutez, je vous ai déjà donné ma carte de naissance deux fois.;2;12;0.1667;6.15
+espeak-ng;small;audio/audio_011.wav;clean;Pouvez-vous me dire quelle est la meilleure clinique pour une opération ?;Poumé, nous m'avons dit qu'elle est la meilleure clinique pour une opération.;7;12;0.5833;6.15
+espeak-ng;small;audio/audio_012.wav;clean;Vous n'écoutez pas ! Je cherche un rendez-vous pour un scan du crâne avec injection le plus tôt possible.;Je ne sais pas, je ne sais pas comment on peut faire de la mécanique, c'est le plus possible.;16;20;0.8;12.05
+espeak-ng;small;audio/audio_013.wav;clean;Bonjour, je voudrais prendre rendez-vous pour une radio des dents.;Bonjour, je vous prépare de vous pour une radio dénon.;5;11;0.4545;5.92
+espeak-ng;small;audio/audio_014.wav;clean;Je voudrais réserver une IRM du bassin, plutôt en fin de journée.;Je voudrais m'aimer, il n'y a même plus pas ça. Plutôt enfin de journée.;12;12;1.0;6.25
+espeak-ng;small;audio/audio_015.wav;clean;Ça ne marche pas, votre système est nul.;S'en emmâchent pas, on s'y est menu !;7;8;0.875;6.81
+espeak-ng;small;audio/audio_016.wav;clean;Je voudrais réserver une radio du sternum, plutôt en fin de journée.;Je voudrais même aimer une radio du Ténor plutôt en fin de journée.;3;12;0.25;5.92
+espeak-ng;small;audio/audio_017.wav;clean;C'est incroyable, personne ne me répond. Est-ce que vous faites une échographie de la thyroïde dans votre centre ?;C'est incroyable, personne ne me réponds. Est-ce que vous faites une échographie de la théorie dans votre sorte ?;3;20;0.15;6.19
+espeak-ng;small;audio/audio_018.wav;clean;Je dois annuler mon rendez-vous de mardi matin.;Je dois annuler mon dégout de mardi matin.;2;9;0.2222;5.89
+espeak-ng;small;audio/audio_019.wav;very degraded;Je suis déjà passé par trois menus, je veux un humain.;Je suis des ra-pa-sé-pa-la-menu, je me manue-na.;10;11;0.9091;8.25
+espeak-ng;small;audio/audio_020.wav;clean;Arrêtez de me poser les mêmes questions, c'est épuisant.;Avez-vous de me ponir les mêmes questions, c'est fini non ?;5;10;0.5;7.03
+espeak-ng;small;audio/audio_021.wav;clean;Bonsoir, je souhaite un rendez-vous pour un scan de la cheville, des deux côtés, de préférence demain.;Bonsoir, je souhaite un démo pour un scan de la chemise, des deux côtés, de préférence de main.;5;18;0.2778;6.92
+espeak-ng;small;audio/audio_022.wav;clean;Allô, c'est pour un scanner des rochers, vous pouvez m'inscrire ? Je perds mon temps, là.;Allô, c'est pour masquer le vélocher, vous pouvez masquer ? Je permets de l'enlever.;10;17;0.5882;7.77
+espeak-ng;small;audio/audio_023.wav;very degraded;Je vous l'ai déjà dit deux fois. Combien de temps dure un scanner ?;Je ne m'en ai jamais de toi. Bon, je t'en veux un 3h.;12;14;0.8571;6.83
+espeak-ng;small;audio/audio_024.wav;clean;C'est incroyable, personne ne me répond. Pouvez-vous me confirmer l'heure de mon rendez-vous de après-demain ?;C'est incroyable, personne ne me répond. Pouvez-vous me confirmer le moment des vous d'après-demain ?;6;20;0.3;6.54
+espeak-ng;small;audio/audio_025.wav;clean;Faut-il arriver en avance le jour du rendez-vous ?;Fortirani me on a mo'sse j'ouvre du monge mou;10;10;1.0;7.63
+espeak-ng;small;audio/audio_026.wav;degraded;Mon rendez-vous de samedi est-il toujours maintenu ?;Mon ennemi de samedi est toujours ma fille.;5;9;0.5556;6.0
+espeak-ng;small;audio/audio_027.wav;clean;J'ai un pacemaker, est-ce que je peux faire une IRM ?;J'ai un pacemaker, est-ce que je peux faire une M?;1;12;0.0833;7.01
+espeak-ng;small;audio/audio_028.wav;clean;Il me faut un examen du foie, vous pouvez m'aider ?;Il me faut un examen du foie, vous pouvez m'aider.;0;11;0.0;5.99
+espeak-ng;small;audio/audio_029.wav;clean;Je voudrais savoir si mon rendez-vous de mercredi est bien enregistré.;Je voudrais savoir si vous en avez vu de mes condis et bien enregistré.;7;12;0.5833;6.3
+espeak-ng;small;audio/audio_030.wav;clean;J'ai perdu ma convocation, pouvez-vous me la renvoyer ?;J'ai perdu ma cumulation. Je ne peux pas me la remettre.;6;10;0.6;7.27
+espeak-ng;small;audio/audio_031.wav;clean;Je cherche un rendez-vous pour une IRM du bassin avec injection le plus tôt possible.;Je cherche à m'en dégoupir, je me basse à mes conjections plutôt possible.;13;16;0.8125;8.31
+espeak-ng;small;audio/audio_032.wav;clean;Est-ce que mon cas est urgent, vous pouvez me le dire ?;Est-ce que mon casette du genre vous pouvez me redire ?;5;12;0.4167;7.55
+espeak-ng;small;audio/audio_033.wav;degraded;Combien de temps dure une radio du sternum ?;Tu n'as pas vu une radio de ces normes ?;8;8;1.0;7.82
+espeak-ng;small;audio/audio_034.wav;clean;Franchement, j'en ai assez. C'est pour un scanner du cerveau, j'ai déjà l'ordonnance.;Franchement, je n'ai pas fait. C'est pour un scâne du cerveau et des alons de nos...;10;17;0.5882;8.88
+espeak-ng;small;audio/audio_035.wav;degraded;Je dois annuler mon rendez-vous de mercredi matin.;Je dois malurer mon rendez-vous de même que l'immatur.;5;9;0.5556;7.76
+espeak-ng;small;audio/audio_036.wav;clean;Je cherche un rendez-vous pour une densitométrie osseuse le plus tôt possible.;Je cherche à amener vous pour une citométrie au sein le plus tôt possible.;5;13;0.3846;8.19
+espeak-ng;small;audio/audio_037.wav;clean;Pouvez-vous me confirmer l'heure de mon rendez-vous de lundi ?;Boumé, Boumé, Boumé, L'un de Mouan et Mou de Lafille.;9;12;0.75;8.1
+espeak-ng;small;audio/audio_038.wav;clean;Combien de temps faut-il pour recevoir les résultats ?;Combien de temps faut-il pour me savoir les résultats ?;2;9;0.2222;7.8
+espeak-ng;small;audio/audio_039.wav;clean;Allô, c'est pour une IRM du cerveau, vous pouvez m'inscrire ?;Allô, c'est pour une année en plus en haut, vous pouvez masquer.;7;12;0.5833;19.84
+espeak-ng;small;audio/audio_040.wav;clean;Je voudrais réserver une IRM des conduits auditifs avec injection, plutôt en fin de journée.;Je voudrais même ennier mes probabilités avec injection plutôt en fin de journée.;6;15;0.4;7.15
+gtts;small;audio/audio_001.wav;clean;Non mais vraiment, vous m'écoutez quand je parle ?;Non mais vraiment, vous m'écoutez quand je parle ?;0;9;0.0;7.21
+gtts;small;audio/audio_002.wav;clean;Franchement, j'en ai assez. Quels sont vos horaires d'ouverture ?;Franchement, j'en ai assez. Quels sont vos horaires d'ouverture ?;0;11;0.0;7.31
+gtts;small;audio/audio_003.wav;clean;Mon rendez-vous de la semaine prochaine est-il toujours maintenu ?;Mont-Rendez-vous de la semaine prochaine, est-il toujours maintenu ?;1;11;0.0909;7.19
+gtts;small;audio/audio_004.wav;clean;Est-ce que vous faites une IRM des seins dans votre centre ?;Est-ce que vous faites une UIRM des seins dans votre centre ?;1;12;0.0833;7.52
+gtts;small;audio/audio_005.wav;degraded;Je veux faire une réclamation concernant ma dernière visite.;Je vais faire une réclamation concernant ma dernière visite.;1;9;0.1111;7.03
+gtts;small;audio/audio_006.wav;degraded;Est-ce que les résultats montrent quelque chose d'anormal ?;Est-ce que les résultats montrent quelque chose d'anormal ?;0;10;0.0;7.3
+gtts;small;audio/audio_007.wav;degraded;C'est pour une radiographie du visage, j'ai déjà l'ordonnance.;C'est pour une radiographie du visage, j'ai déjà l'ordonnance.;0;12;0.0;7.59
+gtts;small;audio/audio_008.wav;degraded;Mon médecin m'a prescrit une radiographie de la tête. Quand puis-je venir ? Vous allez enfin me comprendre ?;Mon médecin m'a prescrit une radiographie de la tête. Quand puis-je venir ? Vous allez enfin me comprendre ?;0;19;0.0;7.59
+gtts;small;audio/audio_009.wav;degraded;Combien de temps dure une IRM en général ?;Combien de temps du ruinier y est réellement général ?;5;8;0.625;7.05
+gtts;small;audio/audio_010.wav;clean;Écoutez, je vous ai déjà donné ma date de naissance deux fois.;Ecoutez, je vous ai déjà donné ma date de naissance deux fois.;1;12;0.0833;7.47
+gtts;small;audio/audio_011.wav;clean;Pouvez-vous me dire quelle est la meilleure clinique pour une opération ?;Pouvez-vous me dire quelle est la meilleure clinique pour une opération ?;0;12;0.0;6.08
+gtts;small;audio/audio_012.wav;clean;Vous n'écoutez pas ! Je cherche un rendez-vous pour un scan du crâne avec injection le plus tôt possible.;Vous n'écoutez pas, je cherche un rendez-vous pour un scan du crâne avec injection le plus tôt possible.;0;20;0.0;7.73
+gtts;small;audio/audio_013.wav;clean;Bonjour, je voudrais prendre rendez-vous pour une radio des dents.;Bonjour, je voudrais prendre rendez-vous pour une radio des dents.;0;11;0.0;6.32
+gtts;small;audio/audio_014.wav;clean;Je voudrais réserver une IRM du bassin, plutôt en fin de journée.;Je voudrais réserver une UIRM du bassin, plutôt en fin de journée.;1;12;0.0833;6.3
+gtts;small;audio/audio_015.wav;clean;Ça ne marche pas, votre système est nul.;Ça ne marche pas, votre système est nul.;0;8;0.0;5.88
+gtts;small;audio/audio_016.wav;clean;Je voudrais réserver une radio du sternum, plutôt en fin de journée.;Je voudrais réserver une radio du sternum, plutôt en fin de journée.;0;12;0.0;5.86
+gtts;small;audio/audio_017.wav;clean;C'est incroyable, personne ne me répond. Est-ce que vous faites une échographie de la thyroïde dans votre centre ?;C'est incroyable. Personne ne me répond. Est-ce que vous faites une échographie de la tiroïde dans votre centre ?;1;20;0.05;6.2
+gtts;small;audio/audio_018.wav;clean;Je dois annuler mon rendez-vous de mardi matin.;Je dois annuler mon rendez-vous de mardi matin.;0;9;0.0;6.69
+gtts;small;audio/audio_019.wav;very degraded;Je suis déjà passé par trois menus, je veux un humain.;Je suis déjà passée par 3 minutes. Je veux un moment.;4;11;0.3636;5.99
+gtts;small;audio/audio_020.wav;clean;Arrêtez de me poser les mêmes questions, c'est épuisant.;Arrêtez de me poser les mêmes questions. C'était puissant.;2;10;0.2;5.75
+gtts;small;audio/audio_021.wav;clean;Bonsoir, je souhaite un rendez-vous pour un scan de la cheville, des deux côtés, de préférence demain.;Bonsoir, je souhaite un rendez-vous pour un scan de la cheville. Des deux côtés, de préférence demain.;0;18;0.0;6.05
+gtts;small;audio/audio_022.wav;clean;Allô, c'est pour un scanner des rochers, vous pouvez m'inscrire ? Je perds mon temps, là.;Allô, c'est pour un scanner déroché. Vous pouvez m'inscrire ? Je perds mon temps, là.;2;17;0.1176;5.89
+gtts;small;audio/audio_023.wav;very degraded;Je vous l'ai déjà dit deux fois. Combien de temps dure un scanner ?;Je vous l'ai déjà dit de quoi. Où vient de tendir un sommeil ?;7;14;0.5;5.79
+gtts;small;audio/audio_024.wav;clean;C'est incroyable, personne ne me répond. Pouvez-vous me confirmer l'heure de mon rendez-vous de après-demain ?;C'est incroyable. Personne ne me répond. Pouvez-vous me confirmer l'heure de mon rendez-vous de après-demain ?;0;20;0.0;6.13
+gtts;small;audio/audio_025.wav;clean;Faut-il arriver en avance le jour du rendez-vous ?;Faut-il arriver en avance le jour du rendez-vous ?;0;10;0.0;5.67
+gtts;small;audio/audio_026.wav;degraded;Mon rendez-vous de samedi est-il toujours maintenu ?;Mon rendez-vous de Samedi est-il toujours maintenu ?;0;9;0.0;5.83
+gtts;small;audio/audio_027.wav;clean;J'ai un pacemaker, est-ce que je peux faire une IRM ?;J'ai un pisse au make-up. Est-ce que je peux faire une IRM ?;4;12;0.3333;6.24
+gtts;small;audio/audio_028.wav;clean;Il me faut un examen du foie, vous pouvez m'aider ?;Il me faut un examen du foie. Vous pouvez m'aider ?;0;11;0.0;6.2
+gtts;small;audio/audio_029.wav;clean;Je voudrais savoir si mon rendez-vous de mercredi est bien enregistré.;Je voudrais savoir si mon rendez-vous de maire creudit est bien enregistré.;2;12;0.1667;5.88
+gtts;small;audio/audio_030.wav;clean;J'ai perdu ma convocation, pouvez-vous me la renvoyer ?;J'ai perdu ma convocation. Pouvez-vous me la renvoyer ?;0;10;0.0;6.26
+gtts;small;audio/audio_031.wav;clean;Je cherche un rendez-vous pour une IRM du bassin avec injection le plus tôt possible.;Je cherche un rendez-vous pour une IRM du bassin avec injection le plus tôt possible.;0;16;0.0;6.16
+gtts;small;audio/audio_032.wav;clean;Est-ce que mon cas est urgent, vous pouvez me le dire ?;Est-ce que mon cas est urgent ? Vous pouvez me le dire ?;0;12;0.0;5.92
+gtts;small;audio/audio_033.wav;degraded;Combien de temps dure une radio du sternum ?;Combien de temps dure une radio du sternum ?;0;8;0.0;5.82
+gtts;small;audio/audio_034.wav;clean;Franchement, j'en ai assez. C'est pour un scanner du cerveau, j'ai déjà l'ordonnance.;Franchement, j'en ai assez. C'est pour un scanner du cerveau. J'ai déjà l'ordonnance.;0;17;0.0;6.19
+gtts;small;audio/audio_035.wav;degraded;Je dois annuler mon rendez-vous de mercredi matin.;Je dois annuler mon rendez-vous des mercres du matin.;3;9;0.3333;6.09
+gtts;small;audio/audio_036.wav;clean;Je cherche un rendez-vous pour une densitométrie osseuse le plus tôt possible.;Je cherche un rendez-vous pour une densite maitrie hausseuse le plus tôt possible.;3;13;0.2308;6.11
+gtts;small;audio/audio_037.wav;clean;Pouvez-vous me confirmer l'heure de mon rendez-vous de lundi ?;Pouvez-vous me confirmer l'heure de mon rendez-vous de lundi ?;0;12;0.0;5.95
+gtts;small;audio/audio_038.wav;clean;Combien de temps faut-il pour recevoir les résultats ?;Combien de temps faut-il pour recevoir les résultats ?;0;9;0.0;5.98
+gtts;small;audio/audio_039.wav;clean;Allô, c'est pour une IRM du cerveau, vous pouvez m'inscrire ?;Allô, c'est pour une URM du cerveau. Vous pouvez m'inscrire ?;1;12;0.0833;5.84
+gtts;small;audio/audio_040.wav;clean;Je voudrais réserver une IRM des conduits auditifs avec injection, plutôt en fin de journée.;Je voudrais réserver une IRM des conduits auditifs avec injection, plutôt en fin de journée.;0;15;0.0;5.97
+edge;small;audio/audio_001.wav;clean;Non mais vraiment, vous m'écoutez quand je parle ?;Non mais vraiment, vous m'écoutez quand je parle ?;0;9;0.0;5.84
+edge;small;audio/audio_002.wav;clean;Franchement, j'en ai assez. Quels sont vos horaires d'ouverture ?;Franchement, j'en ai assez. Quels sont vos horaires d'ouverture ?;0;11;0.0;8.39
+edge;small;audio/audio_003.wav;clean;Mon rendez-vous de la semaine prochaine est-il toujours maintenu ?;Mon rendez-vous de la semaine prochaine est-il toujours maintenu ?;0;11;0.0;6.5
+edge;small;audio/audio_004.wav;clean;Est-ce que vous faites une IRM des seins dans votre centre ?;Est-ce que vous faites une IRM des seins dans votre centre ?;0;12;0.0;6.51
+edge;small;audio/audio_005.wav;degraded;Je veux faire une réclamation concernant ma dernière visite.;Je veux faire une réclamation concernant ma dernière visite.;0;9;0.0;6.58
+edge;small;audio/audio_006.wav;degraded;Est-ce que les résultats montrent quelque chose d'anormal ?;Est-ce que les résultats montrent quelque chose d'anormal ?;0;10;0.0;5.8
+edge;small;audio/audio_007.wav;degraded;C'est pour une radiographie du visage, j'ai déjà l'ordonnance.;C'est pour une radiographie du visage, j'ai déjà l'ordonnance.;0;12;0.0;6.06
+edge;small;audio/audio_008.wav;degraded;Mon médecin m'a prescrit une radiographie de la tête. Quand puis-je venir ? Vous allez enfin me comprendre ?;Mon médecin m'a prescrit une radiographie de la tête. Quand puis-je venir ? Vous allez enfin me comprendre ?;0;19;0.0;6.11
+edge;small;audio/audio_009.wav;degraded;Combien de temps dure une IRM en général ?;Combien de tendures unirèmes en général ?;4;8;0.5;5.65
+edge;small;audio/audio_010.wav;clean;Écoutez, je vous ai déjà donné ma date de naissance deux fois.;Ecoutez, je vous ai déjà donné ma date de naissance deux fois.;1;12;0.0833;5.85
+edge;small;audio/audio_011.wav;clean;Pouvez-vous me dire quelle est la meilleure clinique pour une opération ?;Pouvez-vous me dire quelle est la meilleure clinique pour une opération ?;0;12;0.0;5.91
+edge;small;audio/audio_012.wav;clean;Vous n'écoutez pas ! Je cherche un rendez-vous pour un scan du crâne avec injection le plus tôt possible.;Vous n'écoutez pas. Je cherche un rendez-vous pour un scan du crâne avec injection le plus tôt possible.;0;20;0.0;6.21
+edge;small;audio/audio_013.wav;clean;Bonjour, je voudrais prendre rendez-vous pour une radio des dents.;Bonjour, je voudrais prendre rendez-vous pour une radio des dents.;0;11;0.0;5.7
+edge;small;audio/audio_014.wav;clean;Je voudrais réserver une IRM du bassin, plutôt en fin de journée.;Je voudrais réserver une IRM du bassin, plutôt en fin de journée.;0;12;0.0;5.67
+edge;small;audio/audio_015.wav;clean;Ça ne marche pas, votre système est nul.;Ça ne marche pas, votre système est nul.;0;8;0.0;5.76
+edge;small;audio/audio_016.wav;clean;Je voudrais réserver une radio du sternum, plutôt en fin de journée.;Je voudrais réserver une radio du sternum, plutôt en fin de journée.;0;12;0.0;5.98
+edge;small;audio/audio_017.wav;clean;C'est incroyable, personne ne me répond. Est-ce que vous faites une échographie de la thyroïde dans votre centre ?;C'est incroyable, personne ne me répond. Est-ce que vous faites une échographie de la tiroïde dans votre centre ?;1;20;0.05;6.09
+edge;small;audio/audio_018.wav;clean;Je dois annuler mon rendez-vous de mardi matin.;Je dois annuler mon rendez-vous de mardi matin.;0;9;0.0;5.55
+edge;small;audio/audio_019.wav;very degraded;Je suis déjà passé par trois menus, je veux un humain.;Je suis déjà passée par trois menus, je veux un miment.;2;11;0.1818;5.62
+edge;small;audio/audio_020.wav;clean;Arrêtez de me poser les mêmes questions, c'est épuisant.;Arrêtez de me poser les mêmes questions, c'était puissant.;2;10;0.2;5.9
+edge;small;audio/audio_021.wav;clean;Bonsoir, je souhaite un rendez-vous pour un scan de la cheville, des deux côtés, de préférence demain.;Bonsoir, je souhaite un rendez-vous pour un scan de la cheville, des deux côtés, de préférence de main.;2;18;0.1111;6.01
+edge;small;audio/audio_022.wav;clean;Allô, c'est pour un scanner des rochers, vous pouvez m'inscrire ? Je perds mon temps, là.;Allô, c'est pour un scanner des rochers, vous pouvez m'inscrire ? Je perds mon temps, là.;0;17;0.0;6.39
+edge;small;audio/audio_023.wav;very degraded;Je vous l'ai déjà dit deux fois. Combien de temps dure un scanner ?;Je vous l'ai déjà dit deux fois. Combien de pendurin scanner ?;3;14;0.2143;6.07
+edge;small;audio/audio_024.wav;clean;C'est incroyable, personne ne me répond. Pouvez-vous me confirmer l'heure de mon rendez-vous de après-demain ?;C'est incroyable, personne ne me répond. Pouvez-vous me confirmer lors de mon rendez-vous de après-demain ?;2;20;0.1;6.28
+edge;small;audio/audio_025.wav;clean;Faut-il arriver en avance le jour du rendez-vous ?;Faut-il arriver en avance le jour du rendez-vous ?;0;10;0.0;5.77
+edge;small;audio/audio_026.wav;degraded;Mon rendez-vous de samedi est-il toujours maintenu ?;Mon rendez-vous de samedi est-il toujours maintenu ?;0;9;0.0;6.6
+edge;small;audio/audio_027.wav;clean;J'ai un pacemaker, est-ce que je peux faire une IRM ?;J'ai un PESMaker, est-ce que je peux faire une IRM ?;1;12;0.0833;6.15
+edge;small;audio/audio_028.wav;clean;Il me faut un examen du foie, vous pouvez m'aider ?;Il me faut un examen du foie. Vous pouvez m'aider?;0;11;0.0;5.9
+edge;small;audio/audio_029.wav;clean;Je voudrais savoir si mon rendez-vous de mercredi est bien enregistré.;Je voudrais savoir si mon rendez-vous de mercredi est bien enregistré.;0;12;0.0;6.9
+edge;small;audio/audio_030.wav;clean;J'ai perdu ma convocation, pouvez-vous me la renvoyer ?;J'ai perdu ma convocation, pouvez-vous me la renvoyer ?;0;10;0.0;7.15
+edge;small;audio/audio_031.wav;clean;Je cherche un rendez-vous pour une IRM du bassin avec injection le plus tôt possible.;Je cherche un rendez-vous pour une IRM du bassin avec injection le plus tôt possible.;0;16;0.0;7.19
+edge;small;audio/audio_032.wav;clean;Est-ce que mon cas est urgent, vous pouvez me le dire ?;Est-ce que mon cas est urgent ? Vous pouvez me le dire ?;0;12;0.0;6.98
+edge;small;audio/audio_033.wav;degraded;Combien de temps dure une radio du sternum ?;Combien de tendures une radio du sternum ?;2;8;0.25;6.83
+edge;small;audio/audio_034.wav;clean;Franchement, j'en ai assez. C'est pour un scanner du cerveau, j'ai déjà l'ordonnance.;Franchement, j'en ai assez. C'est pour un scanner du cerveau, j'ai déjà l'ordonnance.;0;17;0.0;7.49
+edge;small;audio/audio_035.wav;degraded;Je dois annuler mon rendez-vous de mercredi matin.;Je dois annuler mon rendez-vous de mercredi matin.;0;9;0.0;6.86
+edge;small;audio/audio_036.wav;clean;Je cherche un rendez-vous pour une densitométrie osseuse le plus tôt possible.;Je cherche un rendez-vous pour une densité maitrie hausseuse le plus tôt possible.;3;13;0.2308;7.1
+edge;small;audio/audio_037.wav;clean;Pouvez-vous me confirmer l'heure de mon rendez-vous de lundi ?;Pouvez-vous me confirmer l'heure de mon rendez-vous de lundi ?;0;12;0.0;7.01
+edge;small;audio/audio_038.wav;clean;Combien de temps faut-il pour recevoir les résultats ?;Combien de temps faut-il pour recevoir les résultats ?;0;9;0.0;6.95
+edge;small;audio/audio_039.wav;clean;Allô, c'est pour une IRM du cerveau, vous pouvez m'inscrire ?;Allô, c'est pour une IRM du cerveau, vous pouvez m'inscrire ?;0;12;0.0;6.99
+edge;small;audio/audio_040.wav;clean;Je voudrais réserver une IRM des conduits auditifs avec injection, plutôt en fin de journée.;Je voudrais réserver une IRM des conduits auditifs avec injection, plutôt en fin de journée.;0;15;0.0;7.15

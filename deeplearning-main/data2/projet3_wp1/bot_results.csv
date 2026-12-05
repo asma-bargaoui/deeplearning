@@ -1,0 +1,22 @@
+﻿jeu;variante;n;top1;acceptation_correcte;acceptation_fausse;clarification;ambigues_demandees;lateralite;appels_llm;ms_par_phrase
+WP1;gazetteer exact;136;1.0;1.0;0.0;0.0;23/23;28/28;0.0;0.55
+WP1;gazetteer + flou;136;1.0;1.0;0.0;0.0;23/23;28/28;0.0;2.14
+WP1;gazetteer + flou + LLM (indisponible);136;1.0;1.0;0.0;0.0;23/23;28/28;0.0;2.51
+WP1 bruit 5 %;gazetteer exact;136;0.717;0.602;0.018;0.381;23/23;12/16;0.0;0.59
+WP1 bruit 5 %;gazetteer + flou;136;0.867;0.796;0.018;0.186;23/23;15/19;0.0;2.49
+WP1 bruit 5 %;gazetteer + flou + LLM (indisponible);136;0.867;0.796;0.018;0.186;23/23;15/19;0.007;2.65
+WP1 bruit 10 %;gazetteer exact;136;0.416;0.31;0.044;0.646;23/23;7/8;0.0;0.57
+WP1 bruit 10 %;gazetteer + flou;136;0.593;0.487;0.053;0.46;23/23;9/12;0.0;3.38
+WP1 bruit 10 %;gazetteer + flou + LLM (indisponible);136;0.593;0.487;0.053;0.46;23/23;9/12;0.059;3.83
+WP1 rdv_existant;gazetteer exact;14;0.857;0.857;0.0;0.143;0/0;0/0;0.0;0.51
+WP1 rdv_existant;gazetteer + flou;14;0.857;0.857;0.0;0.143;0/0;0/0;0.0;1.76
+WP1 rdv_existant;gazetteer + flou + LLM (indisponible);14;0.857;0.857;0.0;0.143;0/0;0/0;0.0;1.92
+libre_dev;gazetteer exact;15;1.0;1.0;0.0;0.0;1/1;2/2;0.0;0.32
+libre_dev;gazetteer + flou;15;1.0;1.0;0.0;0.0;1/1;2/2;0.0;0.96
+libre_dev;gazetteer + flou + LLM (indisponible);15;1.0;1.0;0.0;0.0;1/1;2/2;0.0;0.96
+libre_test;gazetteer exact;20;0.941;0.941;0.0;0.059;3/3;6/6;0.0;0.33
+libre_test;gazetteer + flou;20;1.0;1.0;0.0;0.0;3/3;7/7;0.0;0.97
+libre_test;gazetteer + flou + LLM (indisponible);20;1.0;1.0;0.0;0.0;3/3;7/7;0.0;0.97
+STT Whisper;gazetteer exact;17;0.938;0.938;0.0;0.062;1/1;1/1;0.0;0.51
+STT Whisper;gazetteer + flou;17;1.0;1.0;0.0;0.0;1/1;1/1;0.0;1.73
+STT Whisper;gazetteer + flou + LLM (indisponible);17;1.0;1.0;0.0;0.0;1/1;1/1;0.0;1.92

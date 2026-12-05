@@ -1,0 +1,19 @@
+﻿jeu;variante;n;positifs;precision;rappel;f1;faux_declenchements;f1_5_graines;ms_par_phrase
+WP1 test;lexique;39;12;1.0;0.583;0.737;0.0;;0.08
+WP1 test;MLP (WP1 seul);39;12;1.0;1.0;1.0;0.0;;9.04
+WP1 test;régression logistique;39;12;1.0;1.0;1.0;0.0;;0.08
+WP1 test;MLP (phrase entière);39;12;1.0;0.583;0.737;0.0;;0.02
+WP1 test;MLP;39;12;1.0;1.0;1.0;0.0;0.974 ± 0.021;0.06
+WP1 test;hybride (lexique ou MLP);39;12;1.0;1.0;1.0;0.0;;0.2
+libre_test;lexique;40;18;1.0;0.833;0.909;0.0;;0.08
+libre_test;MLP (WP1 seul);40;18;0.737;0.778;0.757;0.227;;6.29
+libre_test;régression logistique;40;18;0.72;1.0;0.837;0.318;;0.04
+libre_test;MLP (phrase entière);40;18;0.824;0.778;0.8;0.136;;0.02
+libre_test;MLP;40;18;0.778;0.778;0.778;0.182;0.793 ± 0.013;0.05
+libre_test;hybride (lexique ou MLP);40;18;0.818;1.0;0.9;0.182;;0.09
+STT Whisper;lexique;40;14;0.889;0.571;0.696;0.038;;0.08
+STT Whisper;MLP (WP1 seul);40;14;1.0;0.929;0.963;0.0;;6.4
+STT Whisper;régression logistique;40;14;1.0;1.0;1.0;0.0;;0.05
+STT Whisper;MLP (phrase entière);40;14;1.0;0.929;0.963;0.0;;0.02
+STT Whisper;MLP;40;14;1.0;1.0;1.0;0.0;1.000 ± 0.000;0.18
+STT Whisper;hybride (lexique ou MLP);40;14;0.933;1.0;0.966;0.038;;0.15

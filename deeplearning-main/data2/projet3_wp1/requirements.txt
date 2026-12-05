@@ -1,0 +1,12 @@
+numpy
+faster-whisper
+edge-tts
+gTTS
+rapidfuzz
+scikit-learn
+torch
+fastembed
+anthropic
+gradio
+matplotlib
+espeakng-loader
